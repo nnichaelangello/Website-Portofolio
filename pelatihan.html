@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelatihan &amp; Kursus Terverifikasi — Michael Angello Qadosy Riyadi</title>
+  <meta name="description"
+    content="Dokumentasi kredensial, sertifikasi internasional, dan pelatihan profesional terverifikasi Michael Angello Qadosy Riyadi dari Oracle, Microsoft, Google, AWS, Alibaba Cloud, Coursera, IBM, Fortinet, dan asosiasi industri terkemuka." />
+
+  <!-- Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;450;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS (CDN with Custom Config) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            apple: {
+              white: '#FFFFFF',
+              gray: '#F5F5F7',
+              soft: '#E8E8ED',
+              border: 'rgba(0, 0, 0, 0.08)',
+              charcoal: '#1D1D1F',
+              secondary: '#6E6E73',
+              blue: '#0071E3',
+              'blue-hover': '#0077ED',
+              darkBg: '#000000',
+              darkCard: '#1C1C1E',
+              darkElevated: '#2C2C2E',
+              darkBorder: 'rgba(255, 255, 255, 0.1)',
+              darkText: '#F5F5F7',
+              darkSec: '#8E8E93',
+              darkBlue: '#0A84FF',
+            }
+          },
+          fontFamily: {
+            sans: [
+              '-apple-system',
+              'BlinkMacSystemFont',
+              '"SF Pro Display"',
+              '"SF Pro Text"',
+              '"Inter"',
+              'system-ui',
+              'sans-serif',
+            ],
+            mono: [
+              '"JetBrains Mono"',
+              '"Geist Mono"',
+              '"SF Mono"',
+              'Menlo',
+              'monospace',
+            ],
+          },
+          boxShadow: {
+            'apple-sm': '0 1px 2px rgba(0, 0, 0, 0.04)',
+            'apple-md': '0 4px 16px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02)',
+            'apple-lg': '0 12px 32px rgba(0, 0, 0, 0.06), 0 2px 6px rgba(0, 0, 0, 0.03)',
+            'apple-floating': '0 20px 48px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.05)',
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Custom Editorial & Apple Motion Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+
+<body
+  class="bg-[#F5F5F7] dark:bg-[#000000] text-[#1D1D1F] dark:text-[#F5F5F7] antialiased selection:bg-[#0071E3]/20 selection:text-[#0071E3] min-h-screen flex flex-col font-sans transition-colors duration-300">
+
+  <!-- Top Viewport Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- ==================== APPLE DYNAMIC ISLAND NOTIFICATION PILL ==================== -->
+  <div id="floating-toast"
+    class="hidden fixed top-4 left-1/2 -translate-x-1/2 z-50 bg-[#1D1D1F] dark:bg-[#2C2C2E] text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium shadow-apple-floating flex items-center gap-2.5 border border-white/10 pointer-events-none transition-all">
+    <span class="w-2 h-2 rounded-full bg-[#34C759] animate-ping"></span>
+    <span id="toast-message">Notifikasi</span>
+  </div>
+
+  <!-- ==================== APPLE NAVIGATION BAR ==================== -->
+  <header
+    class="apple-glass sticky top-0 z-40 border-b border-black/[0.04] dark:border-white/[0.06] transition-all duration-300">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between">
+
+      <!-- Brand Mark -->
+      <a href="index.html" class="flex items-center gap-2.5 group active:scale-95 transition-transform">
+        <div
+          class="w-8 h-8 rounded-[10px] bg-[#1D1D1F] dark:bg-white text-white dark:text-[#1D1D1F] flex items-center justify-center font-bold text-xs tracking-tight shadow-sm group-hover:bg-[#0071E3] dark:group-hover:bg-[#2997FF] dark:group-hover:text-white transition-colors">
+          MA
+        </div>
+        <div class="flex flex-col">
+          <span class="text-sm font-semibold tracking-tight text-[#1D1D1F] dark:text-white leading-tight">Michael
+            Angello Q.R.</span>
+          <span class="text-[10px] text-[#86868B] dark:text-[#8E8E93] font-mono leading-none hidden sm:block">Researcher
+            &amp; AI Engineer</span>
+        </div>
+      </a>
+
+      <!-- Page Switcher (Apple Floating Pill Segmented Capsule) -->
+      <nav id="page-nav"
+        class="flex items-center p-1 bg-black/[0.04] dark:bg-white/[0.06] rounded-full border border-black/[0.04] dark:border-white/[0.06] shadow-inner overflow-x-auto no-scrollbar max-w-full">
+        <a href="publikasi.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>Publikasi</span></a>
+        <a href="hki.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>HKI</span></a>
+        <a href="kompetisi.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>Kompetisi</span></a>
+        <a href="pelatihan.html" aria-current="page"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-white dark:bg-[#2C2C2E] text-[#1D1D1F] dark:text-white shadow-sm whitespace-nowrap transition-all"><span>Pelatihan</span></a>
+        <a href="sertifikasi.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>Sertifikasi</span></a>
+        <a href="projek.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>Projek</span></a>
+      </nav>
+
+      <!-- Right Quick Actions: Theme Switcher -->
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle-btn" onclick="toggleTheme()"
+          class="w-9 h-9 rounded-full bg-white dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/[0.1] text-[#1D1D1F] dark:text-[#F5F5F7] shadow-sm hover:scale-105 active:scale-95 transition-all flex items-center justify-center"
+          title="Ganti Tema (Tekan 'D')">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT WRAPPER ==================== -->
+  <main class="flex-grow">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+      <div class="flex flex-col lg:flex-row gap-8 xl:gap-12 items-start">
+
+        <!-- ==================== LEFT SIDEBAR NAVIGATION ==================== -->
+        <aside class="w-full lg:w-64 lg:sticky lg:top-24 flex-shrink-0 z-30">
+
+          <!-- Desktop Sidebar -->
+          <div
+            class="hidden lg:flex flex-col p-4 rounded-[26px] bg-white/70 dark:bg-[#1C1C1E]/70 border border-black/[0.06] dark:border-white/[0.08] apple-card-surface shadow-apple-sm backdrop-blur-xl space-y-4">
+
+            <div class="px-2 pt-1 flex items-center justify-between">
+              <span class="text-[10px] font-bold text-[#86868B] dark:text-[#8E8E93] uppercase tracking-wider">
+                Navigasi Kredensial
+              </span>
+            </div>
+
+            <nav id="sidebar-nav" class="flex flex-col space-y-1">
+              <a href="#hero" data-section="hero"
+                class="sidebar-nav-item flex items-center justify-between px-3.5 py-2.5 rounded-[16px] text-xs font-medium text-[#515154] dark:text-[#A1A1A6] hover:bg-black/[0.04] dark:hover:bg-white/[0.06] hover:text-[#1D1D1F] dark:hover:text-white transition-all group active:scale-[0.98]">
+                <div class="flex items-center gap-2.5">
+                  <div
+                    class="w-6 h-6 rounded-lg bg-black/[0.04] dark:bg-white/[0.08] flex items-center justify-center text-[#86868B] dark:text-[#8E8E93] group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                      <polyline points="9 22 9 12 15 12 15 22" />
+                    </svg>
+                  </div>
+                  <span>Tentang Kredensial</span>
+                </div>
+              </a>
+
+              <a href="#metrics-section" data-section="metrics-section"
+                class="sidebar-nav-item flex items-center justify-between px-3.5 py-2.5 rounded-[16px] text-xs font-medium text-[#515154] dark:text-[#A1A1A6] hover:bg-black/[0.04] dark:hover:bg-white/[0.06] hover:text-[#1D1D1F] dark:hover:text-white transition-all group active:scale-[0.98]">
+                <div class="flex items-center gap-2.5">
+                  <div
+                    class="w-6 h-6 rounded-lg bg-black/[0.04] dark:bg-white/[0.08] flex items-center justify-center text-[#86868B] dark:text-[#8E8E93] group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <circle cx="12" cy="8" r="6" />
+                      <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                    </svg>
+                  </div>
+                  <span>Statistik &amp; Standar</span>
+                </div>
+              </a>
+
+              <a href="#categories-section" data-section="categories-section"
+                class="sidebar-nav-item flex items-center justify-between px-3.5 py-2.5 rounded-[16px] text-xs font-medium text-[#515154] dark:text-[#A1A1A6] hover:bg-black/[0.04] dark:hover:bg-white/[0.06] hover:text-[#1D1D1F] dark:hover:text-white transition-all group active:scale-[0.98]">
+                <div class="flex items-center gap-2.5">
+                  <div
+                    class="w-6 h-6 rounded-lg bg-black/[0.04] dark:bg-white/[0.08] flex items-center justify-center text-[#86868B] dark:text-[#8E8E93] group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                    </svg>
+                  </div>
+                  <span>Domain Keahlian</span>
+                </div>
+              </a>
+
+              <a href="#certificates-section" data-section="certificates-section"
+                class="sidebar-nav-item flex items-center justify-between px-3.5 py-2.5 rounded-[16px] text-xs font-medium text-[#515154] dark:text-[#A1A1A6] hover:bg-black/[0.04] dark:hover:bg-white/[0.06] hover:text-[#1D1D1F] dark:hover:text-white transition-all group active:scale-[0.98]">
+                <div class="flex items-center gap-2.5">
+                  <div
+                    class="w-6 h-6 rounded-lg bg-black/[0.04] dark:bg-white/[0.08] flex items-center justify-center text-[#86868B] dark:text-[#8E8E93] group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                      <polyline points="14 2 14 8 20 8" />
+                      <line x1="16" y1="13" x2="8" y2="13" />
+                      <line x1="16" y1="17" x2="8" y2="17" />
+                      <polyline points="10 9 9 9 8 9" />
+                    </svg>
+                  </div>
+                  <span>Katalog Kredensial</span>
+                </div>
+              </a>
+            </nav>
+
+          </div>
+
+          <!-- Mobile Horizontal Sticky Sub-Nav (< lg) -->
+          <div
+            class="lg:hidden sticky top-14 sm:top-16 z-30 -mx-4 px-4 py-2.5 bg-[#F5F5F7]/90 dark:bg-[#000000]/90 backdrop-blur-md border-b border-black/[0.04] dark:border-white/[0.06] overflow-x-auto no-scrollbar flex items-center gap-1.5">
+            <a href="#hero" data-section="hero"
+              class="sidebar-nav-item px-3 py-1.5 rounded-full text-xs font-medium text-[#515154] dark:text-[#A1A1A6] bg-black/[0.03] dark:bg-white/[0.05] whitespace-nowrap active:scale-95 transition-all">
+              Tentang
+            </a>
+            <a href="#metrics-section" data-section="metrics-section"
+              class="sidebar-nav-item px-3 py-1.5 rounded-full text-xs font-medium text-[#515154] dark:text-[#A1A1A6] bg-black/[0.03] dark:bg-white/[0.05] whitespace-nowrap active:scale-95 transition-all">
+              Statistik
+            </a>
+            <a href="#categories-section" data-section="categories-section"
+              class="sidebar-nav-item px-3 py-1.5 rounded-full text-xs font-medium text-[#515154] dark:text-[#A1A1A6] bg-black/[0.03] dark:bg-white/[0.05] whitespace-nowrap active:scale-95 transition-all">
+              Domain
+            </a>
+            <a href="#certificates-section" data-section="certificates-section"
+              class="sidebar-nav-item px-3 py-1.5 rounded-full text-xs font-medium text-[#515154] dark:text-[#A1A1A6] bg-black/[0.03] dark:bg-white/[0.05] whitespace-nowrap active:scale-95 transition-all">
+              Katalog
+            </a>
+          </div>
+
+        </aside>
+
+        <!-- ==================== RIGHT MAIN CONTENT ==================== -->
+        <div class="flex-1 min-w-0 w-full space-y-12 sm:space-y-16">
+
+          <!-- ==================== EDITORIAL HERO SECTION ==================== -->
+          <section id="hero" class="pt-2 sm:pt-4 pb-2 scroll-mt-24">
+
+            <!-- Apple Keynote Two-Tone Display Headline -->
+            <h1
+              class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08] mb-6 text-[#1D1D1F] dark:text-white">
+              Sertifikasi &amp; Pelatihan Terverifikasi.<br />
+              <span class="text-[#86868B] dark:text-[#A1A1A6] font-medium">Standar Kompetensi Industri &amp;
+                Global.</span>
+            </h1>
+
+            <!-- Editorial Description -->
+            <p
+              class="max-w-4xl text-base sm:text-lg lg:text-xl text-[#515154] dark:text-[#A1A1A6] leading-relaxed font-normal">
+              Dokumentasi komprehensif 249 sertifikasi resmi, spesialisasi profesional, dan kredensial kompetensi
+              terverifikasi yang diterbitkan oleh 13 institusi dan platform teknologi global terkemuka di bidang
+              rekayasa perangkat lunak, sains data, kecerdasan buatan, komputasi awan, dan keamanan siber.
+            </p>
+
+          </section>
+
+          <!-- ==================== APPLE BENTO GRID METRICS ==================== -->
+          <section id="metrics-section" class="scroll-mt-24">
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+
+              <!-- Card 1: Total Kredensial -->
+              <div
+                class="bg-white dark:bg-[#1C1C1E] rounded-[28px] p-5 sm:p-6 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface hover:-translate-y-1 hover:shadow-apple-md transition-all duration-300 h-[156px] sm:h-[172px] flex flex-col justify-between group flex flex-col justify-between">
+                <div>
+                  <div
+                    class="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1D1D1F] dark:text-white tracking-tight mb-1 transition-colors">
+                    249
+                  </div>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold text-[#1D1D1F] dark:text-white mb-0.5">
+                    Total Dokumen Sertifikat
+                  </div>
+                  <div class="text-[11px] text-[#86868B] dark:text-[#8E8E93]">
+                    Dokumen Resmi
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 3: Lembaga Penerbit -->
+              <div
+                class="bg-white dark:bg-[#1C1C1E] rounded-[28px] p-5 sm:p-6 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface hover:-translate-y-1 hover:shadow-apple-md transition-all duration-300 h-[156px] sm:h-[172px] flex flex-col justify-between group flex flex-col justify-between">
+                <div>
+                  <div
+                    class="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1D1D1F] dark:text-white tracking-tight mb-1 transition-colors">13</div>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold text-[#1D1D1F] dark:text-white mb-0.5">
+                    Lembaga &amp; Global
+                  </div>
+                  <div class="text-[11px] text-[#86868B] dark:text-[#8E8E93]">
+                    Google, AWS, IBM, dll.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 4: Domain Keahlian -->
+              <div
+                class="bg-white dark:bg-[#1C1C1E] rounded-[28px] p-5 sm:p-6 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface hover:-translate-y-1 hover:shadow-apple-md transition-all duration-300 h-[156px] sm:h-[172px] flex flex-col justify-between group flex flex-col justify-between">
+                <div>
+                  <div
+                    class="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1D1D1F] dark:text-white tracking-tight mb-1 transition-colors">
+                    7
+                  </div>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold text-[#1D1D1F] dark:text-white mb-0.5">
+                    Domain Kompetensi
+                  </div>
+                  <div class="text-[11px] text-[#86868B] dark:text-[#8E8E93]">
+                    AI, Cloud, Cyber, dll.
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </section>
+
+          <!-- ==================== APPLE STORAGE BAR: DOMAIN DISTRIBUTION ==================== -->
+          <section id="categories-section" class="scroll-mt-24">
+            <div
+              class="bg-white dark:bg-[#1C1C1E] rounded-[28px] sm:rounded-[32px] p-6 sm:p-8 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm">
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                <div>
+                  <h2 class="text-base sm:text-lg font-bold text-[#1D1D1F] dark:text-white tracking-tight">
+                    Distribusi Domain &amp; Bidang Keahlian
+                  </h2>
+                  <p class="text-xs text-[#6E6E73] dark:text-[#8E8E93]">
+                    Proporsi portofolio sertifikasi menurut 7 ranah kompetensi industri
+                  </p>
+                </div>
+                <span class="text-xs font-mono text-[#86868B] dark:text-[#8E8E93] self-start sm:self-auto">
+                  249 Total Kredensial
+                </span>
+              </div>
+
+              <!-- macOS Storage Segmented Capsule Track -->
+              <div
+                class="w-full h-3.5 sm:h-4 bg-[#E5E5EA] dark:bg-[#2C2C2E] rounded-full overflow-hidden flex gap-[2px] p-[2px] mb-6 shadow-inner">
+                <div class="h-full bg-indigo-500 hover:opacity-90 transition-opacity cursor-pointer"
+                  style="width: 49.0%" title="Software Engineering: 135 sertifikat (50.6%)"
+                  onclick="filterByCategoryDirect('Software Engineering')"></div>
+                <div class="h-full bg-amber-500 hover:opacity-90 transition-opacity cursor-pointer" style="width: 12.9%"
+                  title="Data Science & Analytics: 47 sertifikat (17.6%)"
+                  onclick="filterByCategoryDirect('Data Science & Analytics')"></div>
+                <div class="h-full bg-blue-500 hover:opacity-90 transition-opacity cursor-pointer" style="width: 24.5%"
+                  title="AI & Deep Learning: 43 sertifikat (16.1%)"
+                  onclick="filterByCategoryDirect('AI & Deep Learning')"></div>
+                <div class="h-full bg-cyan-500 hover:opacity-90 transition-opacity cursor-pointer" style="width: 5.6%"
+                  title="Cloud & DevOps: 26 sertifikat (9.7%)" onclick="filterByCategoryDirect('Cloud & DevOps')"></div>
+                <div class="h-full bg-rose-500 hover:opacity-90 transition-opacity cursor-pointer" style="width: 4.0%"
+                  title="Cybersecurity: 10 sertifikat (3.7%)" onclick="filterByCategoryDirect('Cybersecurity')"></div>
+                <div class="h-full bg-teal-500 hover:opacity-90 transition-opacity cursor-pointer" style="width: 2.0%"
+                  title="IoT & Smart Devices: 3 sertifikat (1.1%)"
+                  onclick="filterByCategoryDirect('IoT & Smart Devices')"></div>
+                <div class="h-full bg-purple-500 hover:opacity-90 transition-opacity cursor-pointer"
+                  style="width: 2.0%" title="Product & Management: 3 sertifikat (1.1%)"
+                  onclick="filterByCategoryDirect('Product & Management')"></div>
+              </div>
+
+              <!-- Interactive Legend Capsule Pills -->
+              <div class="flex flex-wrap items-center gap-2 sm:gap-2.5 text-xs">
+                <button onclick="filterByCategoryDirect('Software Engineering')"
+                  class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] hover:bg-[#E8E8ED] dark:hover:bg-[#3A3A3C] transition-all">
+                  <span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span>
+                  <span class="text-[#1D1D1F] dark:text-white font-medium">Software Engineering:</span>
+                  <span class="text-[#6E6E73] dark:text-[#8E8E93] font-mono">122</span>
+                </button>
+                <button onclick="filterByCategoryDirect('Data Science & Analytics')"
+                  class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] hover:bg-[#E8E8ED] dark:hover:bg-[#3A3A3C] transition-all">
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+                  <span class="text-[#1D1D1F] dark:text-white font-medium">Data Science &amp; Analytics:</span>
+                  <span class="text-[#6E6E73] dark:text-[#8E8E93] font-mono">32</span>
+                </button>
+                <button onclick="filterByCategoryDirect('AI & Deep Learning')"
+                  class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] hover:bg-[#E8E8ED] dark:hover:bg-[#3A3A3C] transition-all">
+                  <span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
+                  <span class="text-[#1D1D1F] dark:text-white font-medium">AI &amp; Deep Learning:</span>
+                  <span class="text-[#6E6E73] dark:text-[#8E8E93] font-mono">61</span>
+                </button>
+                <button onclick="filterByCategoryDirect('Cloud & DevOps')"
+                  class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] hover:bg-[#E8E8ED] dark:hover:bg-[#3A3A3C] transition-all">
+                  <span class="w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
+                  <span class="text-[#1D1D1F] dark:text-white font-medium">Cloud &amp; DevOps:</span>
+                  <span class="text-[#6E6E73] dark:text-[#8E8E93] font-mono">14</span>
+                </button>
+                <button onclick="filterByCategoryDirect('Cybersecurity')"
+                  class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] hover:bg-[#E8E8ED] dark:hover:bg-[#3A3A3C] transition-all">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+                  <span class="text-[#1D1D1F] dark:text-white font-medium">Cybersecurity:</span>
+                  <span class="text-[#6E6E73] dark:text-[#8E8E93] font-mono">10</span>
+                </button>
+                <button onclick="filterByCategoryDirect('IoT & Smart Devices')"
+                  class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] hover:bg-[#E8E8ED] dark:hover:bg-[#3A3A3C] transition-all">
+                  <span class="w-2.5 h-2.5 rounded-full bg-teal-500"></span>
+                  <span class="text-[#1D1D1F] dark:text-white font-medium">IoT &amp; Smart Devices:</span>
+                  <span class="text-[#6E6E73] dark:text-[#8E8E93] font-mono">5</span>
+                </button>
+                <button onclick="filterByCategoryDirect('Product & Management')"
+                  class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] hover:bg-[#E8E8ED] dark:hover:bg-[#3A3A3C] transition-all">
+                  <span class="w-2.5 h-2.5 rounded-full bg-purple-500"></span>
+                  <span class="text-[#1D1D1F] dark:text-white font-medium">Product &amp; Mgmt:</span>
+                  <span class="text-[#6E6E73] dark:text-[#8E8E93] font-mono">5</span>
+                </button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ==================== CERTIFICATES EXPLORER & CONTROLS ==================== -->
+          <section id="certificates-section" class="scroll-mt-24">
+
+            <!-- Controls Surface Bar (Apple Spotlight & Unified Filters) -->
+            <div
+              class="bg-white dark:bg-[#1C1C1E] rounded-[28px] sm:rounded-[32px] p-5 sm:p-6 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface mb-6 flex flex-col gap-4 shadow-apple-sm">
+
+              <!-- Row 1: Spotlight Search & View Switcher -->
+              <div class="flex items-center justify-between gap-3">
+
+                <!-- Apple Spotlight Search Input -->
+                <div class="relative flex-grow">
+                  <div
+                    class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-[#86868B] dark:text-[#8E8E93]">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <circle cx="11" cy="11" r="8" />
+                      <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                  </div>
+                  <input type="text" id="search-input"
+                    placeholder="Cari nama sertifikasi, kursus, lembaga penerbit (Oracle, Google, AWS... Tekan '/')"
+                    class="w-full pl-11 pr-24 py-3 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] text-xs sm:text-sm text-[#1D1D1F] dark:text-white placeholder-[#86868B] dark:placeholder-[#8E8E93] border border-black/[0.03] dark:border-white/[0.04] focus:border-[#0071E3]/50 dark:focus:border-[#2997FF]/50 focus:bg-white dark:focus:bg-[#1C1C1E] focus:ring-4 focus:ring-[#0071E3]/10 dark:focus:ring-[#2997FF]/15 focus:outline-none transition-all shadow-inner" />
+                  <div class="absolute inset-y-0 right-0 pr-3 flex items-center gap-1.5">
+                    <button id="search-clear-btn"
+                      class="hidden p-1 text-[#86868B] hover:text-[#1D1D1F] dark:hover:text-white rounded-full transition-colors"
+                      title="Hapus pencarian">
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                      </svg>
+                    </button>
+                    <kbd
+                      class="hidden sm:inline-flex items-center justify-center px-2 py-0.5 text-[11px] font-mono text-[#86868B] dark:text-[#8E8E93] bg-white dark:bg-[#1C1C1E] border border-black/[0.08] dark:border-white/[0.1] rounded-md shadow-sm">
+                      /
+                    </kbd>
+                  </div>
+                </div>
+
+                <!-- View Switcher (Grid vs List) -->
+                <div
+                  class="flex items-center gap-1 p-1 rounded-full bg-[#E5E5EA]/70 dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] shadow-inner flex-shrink-0">
+                  <button id="view-btn-grid" onclick="setViewMode('grid')"
+                    class="p-2 rounded-full bg-white dark:bg-[#1C1C1E] text-[#1D1D1F] dark:text-white shadow-apple-sm transition-all"
+                    title="Tampilan Grid">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="3" y="3" width="7" height="7" />
+                      <rect x="14" y="3" width="7" height="7" />
+                      <rect x="14" y="14" width="7" height="7" />
+                      <rect x="3" y="14" width="7" height="7" />
+                    </svg>
+                  </button>
+                  <button id="view-btn-list" onclick="setViewMode('list')"
+                    class="p-2 rounded-full text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white transition-all"
+                    title="Tampilan List">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <line x1="8" y1="6" x2="21" y2="6" />
+                      <line x1="8" y1="12" x2="21" y2="12" />
+                      <line x1="8" y1="18" x2="21" y2="18" />
+                      <line x1="3" y1="6" x2="3.01" y2="6" />
+                      <line x1="3" y1="12" x2="3.01" y2="12" />
+                      <line x1="3" y1="18" x2="3.01" y2="18" />
+                    </svg>
+                  </button>
+                </div>
+
+              </div>
+
+              <!-- Row 2: Secondary Dropdown Filters -->
+              <div
+                class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-black/[0.04] dark:border-white/[0.06]">
+
+                <div class="flex flex-wrap items-center gap-2 sm:gap-2.5">
+
+                  <!-- Filter by Provider -->
+                  <div class="relative">
+                    <select id="filter-provider"
+                      class="appearance-none pl-4 pr-9 py-2 rounded-full text-xs font-medium bg-[#F5F5F7] dark:bg-[#2C2C2E] text-[#1D1D1F] dark:text-white border border-black/[0.06] dark:border-white/[0.08] hover:bg-[#E8E8ED] dark:hover:bg-[#3A3A3C] focus:outline-none focus:ring-2 focus:ring-[#0071E3]/20 shadow-sm transition-all cursor-pointer">
+                      <option value="all">Semua Lembaga</option>
+                    </select>
+                    <div
+                      class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-[#86868B] dark:text-[#8E8E93]">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <polyline points="6 9 12 15 18 9" />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <!-- Filter by Category -->
+                  <div class="relative">
+                    <select id="filter-category"
+                      class="appearance-none pl-4 pr-9 py-2 rounded-full text-xs font-medium bg-[#F5F5F7] dark:bg-[#2C2C2E] text-[#1D1D1F] dark:text-white border border-black/[0.06] dark:border-white/[0.08] hover:bg-[#E8E8ED] dark:hover:bg-[#3A3A3C] focus:outline-none focus:ring-2 focus:ring-[#0071E3]/20 shadow-sm transition-all cursor-pointer">
+                      <option value="all">Semua Domain</option>
+                    </select>
+                    <div
+                      class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-[#86868B] dark:text-[#8E8E93]">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <polyline points="6 9 12 15 18 9" />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <!-- Sort Order -->
+                  <div class="relative">
+                    <select id="filter-sort"
+                      class="appearance-none pl-4 pr-9 py-2 rounded-full text-xs font-medium bg-[#F5F5F7] dark:bg-[#2C2C2E] text-[#1D1D1F] dark:text-white border border-black/[0.06] dark:border-white/[0.08] hover:bg-[#E8E8ED] dark:hover:bg-[#3A3A3C] focus:outline-none focus:ring-2 focus:ring-[#0071E3]/20 shadow-sm transition-all cursor-pointer">
+                      <option value="priority">Urutkan: Kredensial Utama</option>
+                      <option value="title-asc">Urutkan: Judul (A &rarr; Z)</option>
+                      <option value="provider-asc">Urutkan: Lembaga (A &rarr; Z)</option>
+                    </select>
+                    <div
+                      class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-[#86868B] dark:text-[#8E8E93]">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <polyline points="6 9 12 15 18 9" />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <!-- Reset Button -->
+                  <button onclick="resetFilters()"
+                    class="px-3.5 py-2 rounded-full text-xs font-medium text-[#86868B] hover:text-[#1D1D1F] dark:hover:text-white hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition-all cursor-pointer active:scale-95"
+                    title="Kembalikan semua filter ke awal">
+                    Atur Ulang
+                  </button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <!-- Result Status Counter -->
+            <div class="flex items-center justify-between mb-4 px-1 text-xs text-[#6E6E73] dark:text-[#8E8E93]">
+              <span id="results-count" class="font-mono">Menampilkan 249 dari 249 sertifikat &amp; kredensial</span>
+              <span class="hidden sm:inline">Klik 'Pratinjau Dokumen' untuk melihat dokumen asli secara
+                interaktif</span>
+            </div>
+
+            <!-- Certificates Output Target Grid/List -->
+            <div id="certificates-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <!-- Dynamically populated by certificates-app.js -->
+            </div>
+
+            <!-- Apple-Style Fluid Pagination Bar -->
+            <div id="pagination-container"
+              class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-black/[0.06] dark:border-white/[0.08]">
+              <!-- Left: Page status info & items-per-page selector -->
+              <div class="flex flex-wrap items-center gap-3 text-xs text-[#6E6E73] dark:text-[#8E8E93]">
+                <span id="pagination-info" class="font-mono text-[11px] sm:text-xs">Halaman 1 dari 30</span>
+                <span class="text-black/20 dark:text-white/20 hidden sm:inline">•</span>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-[11px]">Tampilkan per halaman:</span>
+                  <div
+                    class="inline-flex p-0.5 rounded-full bg-[#E5E5EA]/70 dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] shadow-inner">
+                    <button onclick="setItemsPerPage(9)" id="per-page-9"
+                      class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white dark:bg-[#1C1C1E] text-[#1D1D1F] dark:text-white shadow-sm transition-all">9</button>
+                    <button onclick="setItemsPerPage(18)" id="per-page-18"
+                      class="px-2.5 py-0.5 rounded-full text-[11px] font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white transition-all">18</button>
+                    <button onclick="setItemsPerPage('all')" id="per-page-all"
+                      class="px-2.5 py-0.5 rounded-full text-[11px] font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white transition-all">Semua</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right: Segmented Pill Navigation Controls -->
+              <div class="flex items-center gap-1.5" id="pagination-controls">
+                <!-- Dynamically populated buttons -->
+              </div>
+            </div>
+
+            <!-- Empty State -->
+            <div id="empty-state"
+              class="hidden bg-white dark:bg-[#1C1C1E] rounded-[32px] sm:rounded-[36px] p-12 text-center border border-black/[0.06] dark:border-white/[0.08] apple-card-surface shadow-apple-sm">
+              <div
+                class="w-14 h-14 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] text-[#86868B] dark:text-[#8E8E93] flex items-center justify-center mx-auto mb-4">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+              </div>
+              <h3 class="text-base font-semibold text-[#1D1D1F] dark:text-white mb-1">Tidak ada sertifikat yang cocok
+              </h3>
+              <p class="text-xs text-[#6E6E73] dark:text-[#8E8E93] max-w-sm mx-auto mb-5">
+                Coba gunakan kata kunci lain atau sesuaikan opsi filter lembaga, kategori, atau tipe sertifikasi.
+              </p>
+              <button onclick="resetFilters()"
+                class="px-5 py-2.5 rounded-full text-xs font-semibold bg-[#0071E3] text-white hover:bg-[#0077ED] transition-all shadow-apple-sm active:scale-[0.97]">
+                Kembalikan Semua Filter
+              </button>
+            </div>
+
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== APPLE-STYLE FULLSCREEN CERTIFICATE VIEWER MODAL (macOS Quick Look) ==================== -->
+  <div id="certificate-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 overflow-y-auto modal-backdrop bg-black/70 dark:bg-black/85 backdrop-blur-2xl">
+    <div id="modal-content"
+      class="bg-[#FBFBFD] dark:bg-[#1E1E20] rounded-[24px] sm:rounded-[32px] max-w-4xl w-full border border-black/[0.08] dark:border-white/[0.12] shadow-[0_32px_80px_rgba(0,0,0,0.45)] overflow-hidden flex flex-col h-[88vh] my-auto modal-sheet-anim">
+
+      <!-- macOS Quick Look Top Titlebar -->
+      <div
+        class="px-5 py-3.5 border-b border-black/[0.06] dark:border-white/[0.08] bg-white/70 dark:bg-[#252528]/70 backdrop-blur-xl flex items-center justify-between gap-4 flex-shrink-0">
+        <!-- Left: macOS Traffic Lights & Title -->
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="flex items-center gap-1.5 flex-shrink-0">
+            <span onclick="closeCertificateModal()"
+              class="w-3 h-3 rounded-full bg-[#FF5F56] border border-[#E0443E] hover:opacity-80 transition-opacity cursor-pointer"></span>
+            <span class="w-3 h-3 rounded-full bg-[#FFBD2E] border border-[#DEA123]"></span>
+            <span class="w-3 h-3 rounded-full bg-[#27C93F] border border-[#1AAB29]"></span>
+          </div>
+          <div class="h-4 w-px bg-black/[0.08] dark:bg-white/[0.1] mx-1"></div>
+          <div class="min-w-0">
+            <h2 id="modal-title"
+              class="text-xs sm:text-sm font-semibold text-[#1D1D1F] dark:text-white tracking-tight truncate">
+              Nama Sertifikat
+            </h2>
+            <div class="flex items-center gap-2 text-[10px] text-[#86868B] dark:text-[#8E8E93]">
+              <span id="modal-provider" class="font-medium text-[#0071E3] dark:text-[#2997FF]">Lembaga</span>
+              <span>•</span>
+              <span id="modal-category">Domain</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Quick Look Action Controls -->
+        <div class="flex items-center gap-2 flex-shrink-0">
+          <a id="modal-open-direct-btn" href="#" target="_blank" rel="noopener noreferrer"
+            onclick="playAppleSound('click')"
+            class="px-3 py-1.5 rounded-full text-xs font-medium text-[#1D1D1F] dark:text-white bg-black/[0.04] dark:bg-white/[0.08] hover:bg-black/[0.08] dark:hover:bg-white/[0.12] transition-all flex items-center gap-1.5 shadow-sm active:scale-95"
+            title="Buka Dokumen Asli">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            <span class="hidden sm:inline">Buka Dokumen</span>
+          </a>
+
+          <button id="modal-close-btn" onclick="closeCertificateModal()"
+            class="w-7 h-7 rounded-full text-[#86868B] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white bg-black/[0.04] dark:bg-white/[0.08] hover:bg-black/[0.08] dark:hover:bg-white/[0.12] transition-all flex items-center justify-center flex-shrink-0"
+            title="Tutup (Esc)">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Viewer Body (Dark Velvet Stage) -->
+      <div class="flex-grow bg-[#0F0F11] overflow-hidden flex flex-col relative">
+        <div id="modal-viewer-wrap" class="w-full h-full flex flex-col items-center justify-center">
+          <!-- Dynamically populated: Image preview / PDF viewer -->
+        </div>
+      </div>
+
+      <!-- Modal Footer Bar -->
+      <div
+        class="px-5 py-3 bg-white/70 dark:bg-[#252528]/70 backdrop-blur-xl border-t border-black/[0.06] dark:border-white/[0.08] flex items-center justify-between text-xs text-[#86868B] dark:text-[#8E8E93] flex-shrink-0">
+        <div class="flex items-center gap-2">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#34C759]"></span>
+          <span id="modal-id-info" class="font-mono text-[11px] truncate max-w-sm">ID Dokumen</span>
+        </div>
+        <span class="text-[11px] font-mono hidden sm:inline">
+          Tekan <kbd class="px-1.5 py-0.5 rounded bg-black/[0.06] dark:bg-white/[0.1]">Esc</kbd> untuk keluar
+        </span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING RETURN TO TOP BUTTON ==================== -->
+  <button id="back-to-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); playAppleSound('click');"
+    class="opacity-0 pointer-events-none fixed bottom-6 right-6 z-40 p-3 rounded-full bg-white dark:bg-[#1C1C1E] text-[#1D1D1F] dark:text-white shadow-apple-floating border border-black/[0.08] dark:border-white/[0.1] hover:scale-105 active:scale-95 transition-all"
+    title="Kembali ke atas">
+    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- ==================== APPLE EDITORIAL FOOTER ==================== -->
+  <footer class="bg-white dark:bg-[#1C1C1E] border-t border-black/[0.06] dark:border-white/[0.08] mt-20 py-10 transition-colors min-h-[116px] flex items-center">
+    <div class="w-full max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-2.5">
+        <div class="w-7 h-7 rounded-[10px] bg-[#1D1D1F] dark:bg-white text-white dark:text-[#1D1D1F] flex items-center justify-center font-bold text-xs">MA</div>
+        <span class="text-sm font-semibold tracking-tight text-[#1D1D1F] dark:text-white">Michael Angello Qadosy Riyadi</span>
+      </div>
+      <div class="text-xs text-[#6E6E73] dark:text-[#8E8E93]">Pelatihan &amp; Kursus Terverifikasi • 13 Platform Global</div>
+    </div>
+  </footer>
+
+  <!-- Quick Look Modal -->
+  <div id="quicklook-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 modal-backdrop bg-black/70 dark:bg-black/85 backdrop-blur-2xl">
+    <div class="bg-[#FBFBFD] dark:bg-[#1E1E20] rounded-[24px] sm:rounded-[32px] max-w-5xl w-full border border-black/[0.08] dark:border-white/[0.12] shadow-apple-floating overflow-hidden flex flex-col h-[88vh] modal-sheet-anim">
+      <div class="px-5 py-3.5 border-b border-black/[0.06] dark:border-white/[0.08] bg-white/70 dark:bg-[#252528]/70 backdrop-blur-xl flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="flex items-center gap-1.5 flex-shrink-0">
+            <span onclick="closeQuickLook()" class="w-3 h-3 rounded-full bg-[#FF5F56] cursor-pointer"></span>
+            <span class="w-3 h-3 rounded-full bg-[#FFBD2E]"></span>
+            <span class="w-3 h-3 rounded-full bg-[#27C93F]"></span>
+          </div>
+          <div class="h-4 w-px bg-black/[0.08] dark:bg-white/[0.1]"></div>
+          <div class="min-w-0">
+            <h2 id="modal-title" class="text-xs sm:text-sm font-semibold text-[#1D1D1F] dark:text-white truncate">Judul</h2>
+            <p id="modal-subtitle" class="text-[10px] text-[#86868B] truncate"></p>
+          </div>
+        </div>
+        <div id="modal-tabs-wrap" class="hidden flex items-center gap-1.5 flex-wrap"></div>
+        <div class="flex items-center gap-2">
+          <a id="modal-open-direct-btn" href="#" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full text-xs font-medium text-[#1D1D1F] dark:text-white bg-black/[0.04] dark:bg-white/[0.08] hover:bg-black/[0.08] transition-all">Buka Dokumen</a>
+          <button onclick="closeQuickLook()" class="w-7 h-7 rounded-full text-[#86868B] hover:text-[#1D1D1F] dark:hover:text-white bg-black/[0.04] dark:bg-white/[0.08] flex items-center justify-center">✕</button>
+        </div>
+      </div>
+      <div id="modal-viewer-wrap" class="flex-grow bg-[#0F0F11] overflow-hidden"></div>
+      <div class="px-5 py-2.5 bg-white/70 dark:bg-[#252528]/70 border-t border-black/[0.06] dark:border-white/[0.08] flex items-center justify-between text-[11px] text-[#86868B] font-mono">
+        <span id="modal-id-info">Pelatihan Terverifikasi</span>
+        <span class="hidden sm:inline">Tekan Esc untuk keluar</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (Loaded in strict sequence) -->
+  <script src="js/portfolio-core.js"></script>
+  <script src="js/pelatihan-data.js"></script>
+  <script>
+    let viewMode = 'grid';
+    let currentPage = 1;
+    let itemsPerPage = 9;
+
+    function setViewMode(mode) {
+      playAppleSound('click');
+      viewMode = mode;
+      const g = document.getElementById('view-btn-grid');
+      const l = document.getElementById('view-btn-list');
+      const activeCls = 'p-2 rounded-full bg-white dark:bg-[#1C1C1E] text-[#1D1D1F] dark:text-white shadow-apple-sm transition-all';
+      const idleCls = 'p-2 rounded-full text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white transition-all';
+      if (g) g.className = mode === 'grid' ? activeCls : idleCls;
+      if (l) l.className = mode === 'list' ? activeCls : idleCls;
+      renderPelatihan();
+    }
+
+    function setItemsPerPage(n) {
+      playAppleSound('click');
+      itemsPerPage = n;
+      currentPage = 1;
+      ['9', '18', 'all'].forEach(v => {
+        const b = document.getElementById('per-page-' + v);
+        if (!b) return;
+        const active = (v === 'all' && n === 'all') || Number(v) === n;
+        b.className = active
+          ? 'px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white dark:bg-[#1C1C1E] text-[#1D1D1F] dark:text-white shadow-sm transition-all'
+          : 'px-2.5 py-0.5 rounded-full text-[11px] font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white transition-all';
+      });
+      renderPelatihan();
+    }
+
+    function filterByCategoryDirect(cat) {
+      playAppleSound('click');
+      const sel = document.getElementById('filter-category');
+      if (sel) sel.value = cat;
+      currentPage = 1;
+      renderPelatihan();
+      document.getElementById('certificates-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function resetFilters() {
+      playAppleSound('click');
+      document.getElementById('search-input').value = '';
+      document.getElementById('filter-provider').value = 'all';
+      document.getElementById('filter-category').value = 'all';
+      document.getElementById('filter-sort').value = 'priority';
+      currentPage = 1;
+      renderPelatihan();
+    }
+
+    function renderPelatihan() {
+      const container = document.getElementById('certificates-container');
+      const countEl = document.getElementById('results-count');
+      const pageInfo = document.getElementById('pagination-info');
+      const pageControls = document.getElementById('pagination-controls');
+      const query = (document.getElementById('search-input')?.value || '').trim();
+      const q = query.toLowerCase();
+      const prov = document.getElementById('filter-provider')?.value || 'all';
+      const cat = document.getElementById('filter-category')?.value || 'all';
+      const sort = document.getElementById('filter-sort')?.value || 'priority';
+
+      let items = PELATIHAN_DATA.filter(c => {
+        const mq = !q || c.title.toLowerCase().includes(q) || c.provider.toLowerCase().includes(q) || c.category.toLowerCase().includes(q);
+        const mp = prov === 'all' || c.provider === prov;
+        const mc = cat === 'all' || c.category === cat;
+        return mq && mp && mc;
+      });
+
+      if (sort === 'title-asc') items.sort((a, b) => a.title.localeCompare(b.title));
+      else if (sort === 'provider-asc') items.sort((a, b) => a.provider.localeCompare(b.provider));
+
+      if (countEl) countEl.textContent = `Menampilkan ${items.length} dari ${PELATIHAN_DATA.length} sertifikat & pelatihan`;
+
+      const totalPages = itemsPerPage === 'all' ? 1 : Math.max(1, Math.ceil(items.length / itemsPerPage));
+      if (currentPage > totalPages) currentPage = totalPages;
+      const slice = itemsPerPage === 'all' ? items : items.slice((currentPage - 1) * itemsPerPage, currentPage * itemsPerPage);
+
+      if (pageInfo) pageInfo.textContent = `Halaman ${currentPage} dari ${totalPages}`;
+      if (pageControls) {
+        if (totalPages <= 1) {
+          pageControls.innerHTML = '';
+        } else {
+          pageControls.innerHTML = `
+            <button onclick="if(currentPage>1){currentPage--;renderPelatihan();}" ${currentPage === 1 ? 'disabled' : ''} class="px-3 py-1.5 rounded-full text-xs font-medium bg-white dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/[0.08] disabled:opacity-30">Sebelumnya</button>
+            <button onclick="if(currentPage<${totalPages}){currentPage++;renderPelatihan();}" ${currentPage === totalPages ? 'disabled' : ''} class="px-3 py-1.5 rounded-full text-xs font-medium bg-white dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/[0.08] disabled:opacity-30">Selanjutnya</button>
+          `;
+        }
+      }
+
+      container.className = viewMode === 'grid' ? 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' : 'space-y-4';
+      container.innerHTML = slice.map(cert => viewMode === 'list' ? `
+        <article class="cert-card reveal-item bg-white dark:bg-[#1C1C1E] rounded-[24px] p-4 sm:p-5 border border-black/[0.06] dark:border-white/[0.08] apple-card-surface flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-apple-sm group">
+          <div class="flex items-start sm:items-center gap-4 flex-grow min-w-0">
+            <div class="w-28 sm:w-36 aspect-[16/10] rounded-[14px] overflow-hidden bg-[#F5F5F7] dark:bg-[#141416] ring-1 ring-black/[0.05] dark:ring-white/[0.08] flex-shrink-0 cursor-pointer flex items-center justify-center" onclick="openPelatihanModal(${cert.id})">
+              <canvas data-pdf-url="${cert.filePath}" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas>
+            </div>
+            <div class="min-w-0 flex-grow">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-[#0071E3]/10 text-[#0071E3] dark:text-[#2997FF]">${cert.provider}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-medium bg-black/[0.04] dark:bg-white/[0.08] text-[#6E6E73] dark:text-[#A1A1A6]">${cert.category}</span>
+              </div>
+              <h3 class="text-[15px] font-semibold text-[#1D1D1F] dark:text-white leading-snug cursor-pointer group-hover:text-[#0071E3] transition-colors" onclick="openPelatihanModal(${cert.id})">${highlightMatch(cert.title, query)}</h3>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 flex-shrink-0">
+            <button onclick="openPelatihanModal(${cert.id})" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95">Pratinjau</button>
+          </div>
+        </article>
+      ` : `
+        <article class="cert-card reveal-item bg-white dark:bg-[#1C1C1E] rounded-[28px] p-5 border border-black/[0.06] dark:border-white/[0.08] apple-card-surface flex flex-col justify-between gap-4 shadow-apple-sm group">
+          <div>
+            <div class="aspect-[16/10] rounded-[18px] overflow-hidden bg-[#F5F5F7] dark:bg-[#141416] ring-1 ring-inset ring-black/[0.05] dark:ring-white/[0.08] mb-4 relative cursor-pointer flex items-center justify-center" onclick="openPelatihanModal(${cert.id})">
+              <canvas data-pdf-url="${cert.filePath}" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas>
+              <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <span class="px-3.5 py-1.5 rounded-full bg-white/95 text-[#1D1D1F] text-xs font-semibold shadow-md">Pratinjau Sertifikat</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-[#0071E3]/10 text-[#0071E3] dark:text-[#2997FF]">${cert.provider}</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-medium bg-black/[0.04] dark:bg-white/[0.08] text-[#6E6E73] dark:text-[#A1A1A6]">${cert.category}</span>
+            </div>
+            <h3 class="text-[15px] font-semibold text-[#1D1D1F] dark:text-white leading-snug line-clamp-2 cursor-pointer group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors" onclick="openPelatihanModal(${cert.id})">${highlightMatch(cert.title, query)}</h3>
+          </div>
+          <div class="pt-3 border-t border-black/[0.04] dark:border-white/[0.06] flex items-center justify-between gap-2">
+            <button onclick="openPelatihanModal(${cert.id})" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95">Pratinjau</button>
+          </div>
+        </article>
+      `).join('');
+
+      observeRevealCards('.cert-card.reveal-item');
+      initPdfThumbnails();
+    }
+
+    function openPelatihanModal(id) {
+      const cert = PELATIHAN_DATA.find(x => x.id === id);
+      if (!cert) return;
+      openQuickLook({
+        title: cert.title,
+        subtitle: `${cert.provider} • ${cert.category}`,
+        docs: [{ name: 'Sertifikat PDF', filePath: cert.filePath, fileType: 'pdf' }],
+        activeIndex: 0,
+        idInfo: cert.fileName
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const provSel = document.getElementById('filter-provider');
+      const catSel = document.getElementById('filter-category');
+      if (provSel) {
+        [...new Set(PELATIHAN_DATA.map(c => c.provider))].sort().forEach(p => {
+          const opt = document.createElement('option');
+          opt.value = p;
+          opt.textContent = p;
+          provSel.appendChild(opt);
+        });
+      }
+      if (catSel) {
+        [...new Set(PELATIHAN_DATA.map(c => c.category))].sort().forEach(c => {
+          const opt = document.createElement('option');
+          opt.value = c;
+          opt.textContent = c;
+          catSel.appendChild(opt);
+        });
+      }
+      renderPelatihan();
+      document.getElementById('search-input')?.addEventListener('input', () => { currentPage = 1; renderPelatihan(); });
+      document.getElementById('filter-provider')?.addEventListener('change', () => { currentPage = 1; renderPelatihan(); });
+      document.getElementById('filter-category')?.addEventListener('change', () => { currentPage = 1; renderPelatihan(); });
+      document.getElementById('filter-sort')?.addEventListener('change', () => { currentPage = 1; renderPelatihan(); });
+    });
+  </script>
+</body>
+
+</html>

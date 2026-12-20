@@ -1,0 +1,539 @@
+/* Apple-Inspired Premium Editorial Minimalism & Motion Design */
+
+:root {
+  --apple-white: #FFFFFF;
+  --apple-gray: #F5F5F7;
+  --apple-soft: #E8E8ED;
+  --apple-charcoal: #1D1D1F;
+  --apple-secondary: #86868B;
+  --apple-blue: #0071E3;
+  --apple-blue-hover: #0077ED;
+  --apple-border: rgba(0, 0, 0, 0.06);
+  --apple-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --apple-squircle: 32px;
+}
+
+/* Dark mode variable overrides */
+.dark {
+  --apple-white: #1C1C1E;
+  --apple-gray: #000000;
+  --apple-soft: #2C2C2E;
+  --apple-charcoal: #F5F5F7;
+  --apple-secondary: #A1A1A6;
+  --apple-blue: #2997FF;
+  --apple-blue-hover: #409CFF;
+  --apple-border: rgba(255, 255, 255, 0.08);
+}
+
+/* Custom Apple Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(140, 140, 145, 0.3);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(140, 140, 145, 0.55);
+}
+
+/* Typography & Smooth Font Rendering */
+html {
+  scroll-behavior: smooth;
+  letter-spacing: -0.012em;
+}
+
+body {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Apple Frosted Glass Header */
+.apple-glass {
+  background-color: rgba(245, 245, 247, 0.82);
+  backdrop-filter: blur(28px) saturate(190%);
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+}
+
+.dark .apple-glass {
+  background-color: rgba(18, 18, 20, 0.8);
+  backdrop-filter: blur(28px) saturate(190%);
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+}
+
+/* Apple Navigation Capsule & Interactive Pill States */
+.nav-capsule {
+  background: rgba(0, 0, 0, 0.04);
+  padding: 3px;
+  border-radius: 9999px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  transition: all 0.25s var(--apple-spring);
+}
+
+.dark .nav-capsule {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.nav-link-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 15px;
+  border-radius: 9999px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #6E6E73;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.22s var(--apple-spring);
+  cursor: pointer;
+  user-select: none;
+  border: 1px solid transparent;
+}
+
+@media (max-width: 640px) {
+  .nav-link-item {
+    padding: 5px 11px;
+    font-size: 11px;
+  }
+}
+
+.dark .nav-link-item {
+  color: #8E8E93;
+}
+
+/* Hover state on inactive link */
+.nav-link-item:hover {
+  color: #1D1D1F;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.dark .nav-link-item:hover {
+  color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-link-item:active {
+  transform: scale(0.96);
+}
+
+/* Active State: Apple elevated pill */
+.nav-link-item.active-nav {
+  color: #1D1D1F;
+  background-color: #FFFFFF;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  border-color: rgba(0, 0, 0, 0.06);
+}
+
+.dark .nav-link-item.active-nav {
+  color: #FFFFFF;
+  background-color: #2C2C2E;
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.nav-link-item.active-nav:hover {
+  background-color: #FFFFFF;
+  opacity: 0.98;
+}
+
+.dark .nav-link-item.active-nav:hover {
+  background-color: #2C2C2E;
+  opacity: 0.98;
+}
+
+/* Apple Inner Specular Sheen & Card Surface */
+.apple-card-surface {
+  background: #FFFFFF;
+  box-shadow: 0 2px 12px -2px rgba(0, 0, 0, 0.03),
+              0 16px 36px -6px rgba(0, 0, 0, 0.04),
+              inset 0 1px 0.5px rgba(255, 255, 255, 1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.dark .apple-card-surface {
+  background: #1C1C1E;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5),
+              inset 0 1px 0.5px rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Apple Scroll-Triggered Reveal Animation */
+.pub-card.reveal-item,
+.cert-card.reveal-item {
+  opacity: 0;
+  transform: translateY(22px) scale(0.99);
+  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), 
+              border-color 0.25s ease,
+              background-color 0.3s ease;
+  will-change: opacity, transform;
+}
+
+.pub-card.reveal-item.is-revealed,
+.cert-card.reveal-item.is-revealed {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.pub-card.reveal-item.is-revealed:hover,
+.cert-card.reveal-item.is-revealed:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.07),
+              0 1px 3px rgba(0, 0, 0, 0.03),
+              inset 0 1px 0.5px rgba(255, 255, 255, 1);
+  border-color: rgba(0, 113, 227, 0.22);
+}
+
+.dark .pub-card.reveal-item.is-revealed:hover,
+.dark .cert-card.reveal-item.is-revealed:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 44px -10px rgba(0, 0, 0, 0.6),
+              inset 0 1px 0.5px rgba(255, 255, 255, 0.12);
+  border-color: rgba(41, 151, 255, 0.28);
+}
+
+/* Apple Sliding Segmented Control Track & Thumb */
+.segmented-track {
+  position: relative;
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 9999px;
+}
+
+.segmented-thumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  height: calc(100% - 6px);
+  border-radius: 9999px;
+  transition: transform 0.3s var(--apple-spring), width 0.3s var(--apple-spring);
+  z-index: 1;
+}
+
+/* Dynamic Island Toast (Top Center Dropdown) */
+@keyframes dynamicIslandDrop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -24px) scale(0.92);
+  }
+  60% {
+    transform: translate(-50%, 4px) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+.dynamic-island-anim {
+  animation: dynamicIslandDrop 0.38s var(--apple-spring) forwards;
+}
+
+/* Modal Backdrop Blur */
+.modal-backdrop {
+  backdrop-filter: blur(25px) saturate(190%);
+  -webkit-backdrop-filter: blur(25px) saturate(190%);
+  animation: fadeIn 0.25s ease forwards;
+}
+
+.modal-sheet-anim {
+  animation: modalScaleUp 0.35s var(--apple-spring) forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Scroll Progress Bar at the top of viewport */
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, #0071E3, #30B0C7, #0071E3);
+  z-index: 60;
+  width: 0%;
+  transition: width 0.1s linear;
+}
+
+/* Highlighted search match */
+mark.search-highlight {
+  background-color: rgba(0, 113, 227, 0.16);
+  color: #0071E3;
+  padding: 0.1em 0.25em;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.dark mark.search-highlight {
+  background-color: rgba(41, 151, 255, 0.25);
+  color: #2997FF;
+}
+
+/* Apple Keynote Text Gradient */
+.apple-headline-gradient {
+  background: linear-gradient(180deg, #1D1D1F 0%, #3D3D3F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .apple-headline-gradient {
+  background: linear-gradient(180deg, #FFFFFF 0%, #A1A1A6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Floating Return to Top Button */
+#back-to-top {
+  transition: opacity 0.25s ease, transform 0.25s var(--apple-spring);
+}
+
+/* Line Clamps */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Print Optimization */
+@media print {
+  nav, .filter-section, .no-print, button, #scroll-progress, #back-to-top, #floating-toast {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .pub-card {
+    border: 1px solid #ddd !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+    margin-bottom: 1.5rem !important;
+  }
+}
+
+/* Apple Sidebar In-Page Navigation */
+.sidebar-nav-item {
+  position: relative;
+  transition: all 0.2s var(--apple-spring);
+}
+
+.sidebar-nav-item.active-sidebar-nav {
+  background-color: rgba(0, 113, 227, 0.1);
+  color: #0071E3 !important;
+  font-weight: 600;
+}
+
+.sidebar-nav-item.active-sidebar-nav svg {
+  color: #0071E3 !important;
+}
+
+.dark .sidebar-nav-item.active-sidebar-nav {
+  background-color: rgba(41, 151, 255, 0.15);
+  color: #2997FF !important;
+}
+
+.dark .sidebar-nav-item.active-sidebar-nav svg {
+  color: #2997FF !important;
+}
+
+@media (max-width: 1023px) {
+  .sidebar-nav-item.active-sidebar-nav {
+    background-color: #1D1D1F !important;
+    color: #FFFFFF !important;
+  }
+  .dark .sidebar-nav-item.active-sidebar-nav {
+    background-color: #FFFFFF !important;
+    color: #1D1D1F !important;
+  }
+}
+
+
+/* ==================== APPLE INTERACTIVE SPECULAR SPOTLIGHT & SPRING MOTION ==================== */
+.apple-card-surface {
+  position: relative;
+  transition: transform 0.42s var(--apple-spring), box-shadow 0.42s var(--apple-spring), border-color 0.28s ease;
+}
+
+.apple-card-surface::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  background: radial-gradient(
+    420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(0, 113, 227, 0.06),
+    transparent 65%
+  );
+}
+
+.dark .apple-card-surface::after {
+  background: radial-gradient(
+    420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(41, 151, 255, 0.1),
+    transparent 65%
+  );
+}
+
+.apple-card-surface:hover::after {
+  opacity: 1;
+}
+
+/* Tactile Apple Spring Button Press */
+button, a[class*="rounded-full"] {
+  transition: transform 0.24s var(--apple-spring), background-color 0.2s ease, box-shadow 0.25s ease, color 0.2s ease;
+}
+
+button:active, a[class*="rounded-full"]:active {
+  transform: scale(0.96);
+}
+
+/* ==================== APPLE AMBIENT SHIMMER & GALLERY OVERLAY ==================== */
+@keyframes subtlePulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(52, 199, 89, 0.35); }
+  50% { box-shadow: 0 0 0 6px rgba(52, 199, 89, 0); }
+}
+
+.bg-\[\#34C759\] {
+  animation: subtlePulseGlow 2.4s infinite;
+}
+
+/* ==================== CINEMATIC APPLE SCROLL REVEAL ==================== */
+.cert-card.reveal-item {
+  opacity: 0;
+  transform: translateY(36px) scale(0.975);
+  filter: blur(4px);
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+              filter 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cert-card.reveal-item.is-revealed {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+/* ==================== CHOREOGRAPHED APPLE SCROLL REVEAL ==================== */
+.cert-card.reveal-item.is-revealed h2,
+.cert-card.reveal-item.is-revealed p {
+  animation: appleTextSlide 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cert-card.reveal-item.is-revealed .group {
+  animation: applePhotoPop 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both;
+}
+
+@keyframes appleTextSlide {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes applePhotoPop {
+  from { opacity: 0; transform: scale(0.95) translateY(12px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* ==================== APPLE SCROLLYTELLING DECORATIONS ==================== */
+.apple-dot-grid {
+  background-image: radial-gradient(rgba(29, 29, 31, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.dark .apple-dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+}
+
+.apple-story-thread {
+  width: 2px;
+  background: linear-gradient(180deg, rgba(0, 113, 227, 0) 0%, rgba(0, 113, 227, 0.45) 50%, rgba(0, 113, 227, 0) 100%);
+}
+
+.dark .apple-story-thread {
+  background: linear-gradient(180deg, rgba(41, 151, 255, 0) 0%, rgba(41, 151, 255, 0.5) 50%, rgba(41, 151, 255, 0) 100%);
+}
+
+.story-rail-dot {
+  transition: all 0.35s var(--apple-spring);
+}
+
+.story-rail-dot.is-active {
+  width: 22px;
+  background-color: #0071E3;
+}
+
+.dark .story-rail-dot.is-active {
+  background-color: #2997FF;
+}
+
+@keyframes floatGentle {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.apple-float-slow {
+  animation: floatGentle 5.5s ease-in-out infinite;
+}
+
+/* ==================== INFINITE RIGHTWARD CERTIFICATE MARQUEE ==================== */
+.cert-marquee-viewport {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+}
+
+.cert-marquee-track {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+  animation: marqueeScrollRight 48s linear infinite;
+  will-change: transform;
+}
+
+.cert-marquee-viewport:hover .cert-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marqueeScrollRight {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0%); }
+}

@@ -1,0 +1,1738 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Michael Angello Qadosy Riyadi — Researcher &amp; AI Engineer</title>
+  <meta name="description"
+    content="Kisah perjalanan riset terapan, prestasi Belmawa LIDM &amp; kompetisi, pengalaman mengajar asisten praktikum, pengabdian masyarakat, AI Volution, Samsung Innovation Campus, dan sertifikasi internasional oleh Michael Angello Qadosy Riyadi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;450;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            apple: { white: '#FFFFFF', gray: '#F5F5F7', soft: '#E8E8ED', charcoal: '#1D1D1F', secondary: '#6E6E73', blue: '#0071E3', 'blue-hover': '#0077ED', darkBg: '#000000', darkCard: '#1C1C1E', darkElevated: '#2C2C2E', darkText: '#F5F5F7', darkSec: '#8E8E93', darkBlue: '#0A84FF' }
+          },
+          fontFamily: {
+            sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"SF Pro Text"', '"Inter"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', '"Geist Mono"', '"SF Mono"', 'Menlo', 'monospace']
+          },
+          boxShadow: {
+            'apple-sm': '0 1px 2px rgba(0, 0, 0, 0.04)',
+            'apple-md': '0 4px 16px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02)',
+            'apple-lg': '0 12px 32px rgba(0, 0, 0, 0.06), 0 2px 6px rgba(0, 0, 0, 0.03)',
+            'apple-floating': '0 20px 48px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.05)'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+
+<body
+  class="bg-[#F5F5F7] dark:bg-[#000000] text-[#1D1D1F] dark:text-[#F5F5F7] antialiased selection:bg-[#0071E3]/20 selection:text-[#0071E3] min-h-screen flex flex-col font-sans transition-colors duration-300">
+  <div id="scroll-progress"></div>
+
+  <div id="floating-toast"
+    class="hidden fixed top-4 left-1/2 -translate-x-1/2 z-50 bg-[#1D1D1F] dark:bg-[#2C2C2E] text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium shadow-apple-floating flex items-center gap-2.5 border border-white/10 pointer-events-none transition-all">
+    <span class="w-2 h-2 rounded-full bg-[#34C759] animate-ping"></span>
+    <span id="toast-message">Notifikasi</span>
+  </div>
+
+  <!-- Minimalist Side Story Progress Rail (Desktop xl+) -->
+  <aside aria-label="Progres Cerita"
+    class="hidden 2xl:flex fixed right-7 top-1/2 -translate-y-1/2 z-30 flex-col items-end gap-2.5 p-3 rounded-2xl bg-white/60 dark:bg-[#1C1C1E]/60 backdrop-blur-xl border border-black/[0.05] dark:border-white/[0.08] shadow-apple-sm">
+    <a href="#story-publikasi" data-rail="story-publikasi" title="01 • Riset & Publikasi"
+      class="group flex items-center gap-2">
+      <span class="text-[10px] font-mono text-[#86868B] opacity-0 group-hover:opacity-100 transition-opacity">01
+        Riset</span>
+      <span class="story-rail-dot h-1.5 w-2.5 rounded-full bg-black/20 dark:bg-white/25"></span>
+    </a>
+    <a href="#story-lidm" data-rail="story-lidm" title="02 • Belmawa LIDM" class="group flex items-center gap-2">
+      <span class="text-[10px] font-mono text-[#86868B] opacity-0 group-hover:opacity-100 transition-opacity">02
+        LIDM</span>
+      <span class="story-rail-dot h-1.5 w-2.5 rounded-full bg-black/20 dark:bg-white/25"></span>
+    </a>
+    <a href="#story-lomba" data-rail="story-lomba" title="03 • Kompetisi" class="group flex items-center gap-2">
+      <span class="text-[10px] font-mono text-[#86868B] opacity-0 group-hover:opacity-100 transition-opacity">03
+        Lomba</span>
+      <span class="story-rail-dot h-1.5 w-2.5 rounded-full bg-black/20 dark:bg-white/25"></span>
+    </a>
+    <a href="#story-asprak" data-rail="story-asprak" title="04 • Mengajar" class="group flex items-center gap-2">
+      <span class="text-[10px] font-mono text-[#86868B] opacity-0 group-hover:opacity-100 transition-opacity">04
+        Mengajar</span>
+      <span class="story-rail-dot h-1.5 w-2.5 rounded-full bg-black/20 dark:bg-white/25"></span>
+    </a>
+    <a href="#story-abdimas" data-rail="story-abdimas" title="05 • Abdimas" class="group flex items-center gap-2">
+      <span class="text-[10px] font-mono text-[#86868B] opacity-0 group-hover:opacity-100 transition-opacity">05
+        Abdimas</span>
+      <span class="story-rail-dot h-1.5 w-2.5 rounded-full bg-black/20 dark:bg-white/25"></span>
+    </a>
+    <a href="#story-aivolution" data-rail="story-aivolution" title="06 • AI Volution"
+      class="group flex items-center gap-2">
+      <span class="text-[10px] font-mono text-[#86868B] opacity-0 group-hover:opacity-100 transition-opacity">06 AI
+        Volution</span>
+      <span class="story-rail-dot h-1.5 w-2.5 rounded-full bg-black/20 dark:bg-white/25"></span>
+    </a>
+    <a href="#story-sic" data-rail="story-sic" title="07 • SIC Batch 5" class="group flex items-center gap-2">
+      <span class="text-[10px] font-mono text-[#86868B] opacity-0 group-hover:opacity-100 transition-opacity">07
+        SIC</span>
+      <span class="story-rail-dot h-1.5 w-2.5 rounded-full bg-black/20 dark:bg-white/25"></span>
+    </a>
+    <a href="#story-projek" data-rail="story-projek" title="08 • Projek AI" class="group flex items-center gap-2">
+      <span class="text-[10px] font-mono text-[#86868B] opacity-0 group-hover:opacity-100 transition-opacity">08
+        Projek</span>
+      <span class="story-rail-dot h-1.5 w-2.5 rounded-full bg-black/20 dark:bg-white/25"></span>
+    </a>
+    <a href="#story-sertifikasi" data-rail="story-sertifikasi" title="09 • Sertifikasi"
+      class="group flex items-center gap-2">
+      <span class="text-[10px] font-mono text-[#86868B] opacity-0 group-hover:opacity-100 transition-opacity">09
+        Lisensi</span>
+      <span class="story-rail-dot h-1.5 w-2.5 rounded-full bg-black/20 dark:bg-white/25"></span>
+    </a>
+  </aside>
+
+  <!-- ==================== APPLE NAVIGATION BAR ==================== -->
+  <header
+    class="apple-glass sticky top-0 z-40 border-b border-black/[0.04] dark:border-white/[0.06] transition-all duration-300">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-2.5 group active:scale-95 transition-transform flex-shrink-0">
+        <div
+          class="w-8 h-8 rounded-[10px] bg-[#1D1D1F] dark:bg-white text-white dark:text-[#1D1D1F] flex items-center justify-center font-bold text-xs tracking-tight shadow-sm group-hover:bg-[#0071E3] dark:group-hover:bg-[#2997FF] dark:group-hover:text-white transition-colors">
+          MA</div>
+        <div class="hidden md:flex flex-col">
+          <span class="text-sm font-semibold tracking-tight text-[#1D1D1F] dark:text-white leading-tight">Michael
+            Angello Q.R.</span>
+          <span class="text-[10px] text-[#86868B] dark:text-[#8E8E93] font-mono leading-none">Researcher &amp; AI
+            Engineer</span>
+        </div>
+      </a>
+
+      <nav id="page-nav"
+        class="flex items-center p-1 bg-black/[0.04] dark:bg-white/[0.06] rounded-full border border-black/[0.04] dark:border-white/[0.06] shadow-inner overflow-x-auto no-scrollbar max-w-full">
+        <a href="publikasi.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>Publikasi</span></a>
+        <a href="hki.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>HKI</span></a>
+        <a href="kompetisi.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>Kompetisi</span></a>
+        <a href="pelatihan.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>Pelatihan</span></a>
+        <a href="sertifikasi.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>Sertifikasi</span></a>
+        <a href="projek.html"
+          class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#6E6E73] dark:text-[#8E8E93] hover:text-[#1D1D1F] dark:hover:text-white whitespace-nowrap transition-all"><span>Projek</span></a>
+      </nav>
+
+      <button id="theme-toggle-btn" onclick="toggleTheme()"
+        class="w-9 h-9 rounded-full bg-white dark:bg-[#1C1C1E] border border-black/[0.06] dark:border-white/[0.1] text-[#1D1D1F] dark:text-[#F5F5F7] shadow-sm hover:scale-105 active:scale-95 transition-all flex items-center justify-center flex-shrink-0"
+        title="Ganti Tema (Tekan 'D')">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== ARCHITECTURAL HERO SECTION ==================== -->
+  <section class="relative z-10 overflow-hidden border-b border-black/[0.04] dark:border-white/[0.06]">
+    <!-- Subtle Apple Ambient Glow & Dot Matrix Decoration -->
+    <div class="absolute inset-0 apple-dot-grid opacity-55 pointer-events-none"></div>
+    <div
+      class="absolute -top-32 -right-32 w-[480px] h-[480px] rounded-full bg-[#0071E3]/[0.07] dark:bg-[#2997FF]/[0.1] blur-3xl pointer-events-none">
+    </div>
+    <div
+      class="absolute bottom-0 left-1/4 w-[360px] h-[220px] rounded-full bg-[#30B0C7]/[0.06] dark:bg-[#30B0C7]/[0.08] blur-3xl pointer-events-none">
+    </div>
+
+    <div class="relative z-10 max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-0 sm:pt-16">
+      <div class="max-w-4xl">
+        <!-- Executive Narrative -->
+        <div>
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/85 dark:bg-[#1C1C1E]/85 backdrop-blur-md border border-black/[0.06] dark:border-white/[0.1] text-xs font-medium text-[#515154] dark:text-[#A1A1A6] mb-6 shadow-apple-sm">
+            <span class="w-2 h-2 rounded-full bg-[#34C759]"></span>
+            <span>Telkom University Kampus Surabaya • Researcher &amp; AI Engineer</span>
+          </div>
+          <h1
+            class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08] mb-6 text-[#1D1D1F] dark:text-white">
+            Michael Angello Qadosy Riyadi.<br />
+            <span class="text-[#86868B] dark:text-[#A1A1A6] font-medium">Dari Riset Kampus ke Dampak Nyata.</span>
+          </h1>
+          <p
+            class="text-base sm:text-lg lg:text-xl text-[#515154] dark:text-[#A1A1A6] leading-relaxed font-normal max-w-3xl mb-8">
+            Sebuah perjalanan merangkai <strong class="text-[#1D1D1F] dark:text-white font-semibold">sains, empati, dan
+              rekayasa kecerdasan buatan</strong> — mulai dari meja laboratorium, panggung inovasi <strong
+              class="text-[#1D1D1F] dark:text-white font-semibold">Belmawa LIDM</strong> dan kompetisi internasional,
+            ruang kelas praktikum, hingga turun langsung melayani sekolah inklusi dan desa.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="#story-publikasi"
+              class="px-6 py-3 rounded-full text-xs sm:text-sm font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white shadow-apple-md transition-all active:scale-95">Mulai
+              Menjelajahi Kisah &darr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Executive Metrics Strip (Full-Width Centered) -->
+      <div
+        class="mt-10 grid grid-cols-3 sm:grid-cols-6 gap-3 sm:gap-4 py-6 sm:py-8 border-t border-black/[0.06] dark:border-white/[0.08] text-center">
+        <a href="publikasi.html" class="group">
+          <div
+            class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors"
+            data-count="21">21</div>
+          <div class="text-[11px] text-[#6E6E73] dark:text-[#8E8E93]">Publikasi</div>
+        </a>
+        <a href="hki.html" class="group">
+          <div
+            class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors"
+            data-count="8">8</div>
+          <div class="text-[11px] text-[#6E6E73] dark:text-[#8E8E93]">HKI DJKI</div>
+        </a>
+        <a href="kompetisi.html" class="group">
+          <div
+            class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors"
+            data-count="21">21</div>
+          <div class="text-[11px] text-[#6E6E73] dark:text-[#8E8E93]">Kompetisi</div>
+        </a>
+        <a href="pelatihan.html" class="group">
+          <div
+            class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors"
+            data-count="249">249</div>
+          <div class="text-[11px] text-[#6E6E73] dark:text-[#8E8E93]">Pelatihan</div>
+        </a>
+        <a href="sertifikasi.html" class="group">
+          <div
+            class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors"
+            data-count="6">6</div>
+          <div class="text-[11px] text-[#6E6E73] dark:text-[#8E8E93]">Sertifikasi</div>
+        </a>
+        <a href="projek.html" class="group">
+          <div
+            class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight group-hover:text-[#0071E3] dark:group-hover:text-[#2997FF] transition-colors"
+            data-count="3">3</div>
+          <div class="text-[11px] text-[#6E6E73] dark:text-[#8E8E93]">Projek AI</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN STORYTELLING CONTENT ==================== -->
+  <main class="flex-grow relative z-10">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 sm:pt-10 sm:pb-16 space-y-8 sm:space-y-10">
+
+      <!-- PARTNER LOGOS STRIP (OFFICIAL BRAND LOGOS) -->
+      <section>
+        <div
+          class="bg-white dark:bg-[#1C1C1E] rounded-[28px] p-6 sm:p-8 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm">
+          <div
+            class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 items-center justify-items-center text-[#1D1D1F] dark:text-[#F5F5F7]">
+            <!-- Google -->
+            <div class="flex items-center gap-2.5 opacity-85 hover:opacity-100 transition-opacity">
+              <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+              </svg>
+              <span class="text-sm font-semibold">Google</span>
+            </div>
+            <!-- Microsoft -->
+            <div class="flex items-center gap-2.5 opacity-85 hover:opacity-100 transition-opacity">
+              <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#F25022" d="M1 1h10.5v10.5H1z"/>
+                <path fill="#7FBA00" d="M12.5 1H23v10.5H12.5z"/>
+                <path fill="#00A4EF" d="M1 12.5h10.5V23H1z"/>
+                <path fill="#FFB900" d="M12.5 12.5H23V23H12.5z"/>
+              </svg>
+              <span class="text-sm font-semibold">Microsoft</span>
+            </div>
+            <!-- Oracle -->
+            <div class="flex items-center gap-2.5 opacity-85 hover:opacity-100 transition-opacity">
+              <svg class="w-6 h-5 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#F80000" d="M16.412 4.412h-8.82a7.588 7.588 0 0 0-.008 15.176h8.828a7.588 7.588 0 0 0 0-15.176zm-.193 12.502H7.786a4.915 4.915 0 0 1 0-9.828h8.433a4.914 4.914 0 0 1 0 9.828z"/>
+              </svg>
+              <span class="text-sm font-semibold">Oracle</span>
+            </div>
+            <!-- AWS -->
+            <div class="flex items-center gap-2.5 opacity-85 hover:opacity-100 transition-opacity">
+              <svg class="w-7 h-5 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path class="fill-[#232F3E] dark:fill-white" d="M6.76 11.46c0 .44.05.79.13 1.06.09.27.21.56.37.87.06.09.08.18.08.26 0 .11-.07.22-.21.33l-.71.47c-.1.07-.2.1-.3.1-.12 0-.23-.05-.34-.16a3.48 3.48 0 0 1-.4-.52 8.7 8.7 0 0 1-.34-.65c-.86 1.01-1.94 1.52-3.24 1.52-.92 0-1.66-.26-2.21-.79-.55-.53-.83-1.24-.83-2.12 0-.94.33-1.7 1-2.28.67-.58 1.56-.87 2.68-.87.37 0 .75.03 1.15.09.4.06.81.14 1.24.26v-.85c0-.88-.18-1.5-.55-1.85-.37-.35-1-.53-1.89-.53-.41 0-.82.05-1.25.15-.43.1-.85.23-1.25.38a2.32 2.32 0 0 1-.4.15c-.09 0-.15-.04-.19-.11-.04-.08-.06-.19-.06-.34v-.51c0-.18.03-.31.08-.39.06-.08.16-.16.32-.24.4-.21.88-.38 1.43-.52.55-.14 1.14-.21 1.77-.21 1.35 0 2.34.31 2.97.92.63.61.94 1.53.94 2.77v3.63zm-3.51 1.77c.36 0 .74-.07 1.12-.2.38-.13.72-.37 1.01-.7.17-.2.3-.43.37-.68.07-.25.11-.55.11-.91v-.44a8.9 8.9 0 0 0-1-.18 7.5 7.5 0 0 0-1-.07c-.71 0-1.23.14-1.56.43-.33.29-.5.7-.5 1.23 0 .49.13.87.38 1.13.26.26.62.39 1.07.39zm7.18 1.27c-.19 0-.32-.03-.4-.1-.08-.07-.15-.2-.21-.4L7.48 6.45c-.06-.21-.09-.35-.09-.43 0-.17.09-.26.26-.26h1.11c.2 0 .34.03.42.1.08.07.14.2.2.4l1.67 6.59 1.55-6.59c.05-.21.11-.34.19-.4.09-.07.23-.1.43-.1h.9c.2 0 .34.03.42.1.09.07.15.2.2.4l1.57 6.67 1.72-6.67c.06-.21.13-.34.21-.4.08-.07.22-.1.41-.1h1.05c.18 0 .27.09.27.26 0 .05-.01.11-.02.18-.02.07-.04.16-.08.27L17.4 14c-.06.2-.13.33-.21.4-.09.07-.22.1-.4.1h-.97c-.2 0-.34-.03-.42-.1-.09-.07-.15-.2-.2-.4l-1.54-6.42L12.14 14c-.05.2-.11.33-.2.4-.08.07-.23.1-.43.1zm10.67.26c-.52 0-1.03-.06-1.54-.18a5.4 5.4 0 0 1-1.15-.38c-.16-.09-.27-.18-.32-.28a.65.65 0 0 1-.07-.3v-.55c0-.23.08-.34.25-.34.07 0 .14.01.21.04.07.03.17.07.29.12.4.18.83.32 1.3.42.47.1.93.15 1.39.15.73 0 1.29-.13 1.69-.39.4-.26.6-.63.6-1.11 0-.33-.1-.6-.31-.82-.21-.22-.59-.41-1.15-.59l-1.66-.52c-.84-.27-1.46-.65-1.85-1.16-.4-.5-.6-1.08-.6-1.72 0-.5.11-.95.32-1.35.22-.4.51-.73.88-1 .37-.27.8-.48 1.28-.62.48-.14.99-.21 1.53-.21.27 0 .54.02.81.05.27.03.52.08.76.14.23.06.45.13.65.21.2.08.35.16.47.24.16.1.27.2.33.29.06.1.09.22.09.36v.5c0 .23-.08.35-.25.35-.09 0-.23-.05-.42-.14-.63-.29-1.33-.44-2.12-.44-.66 0-1.18.11-1.56.33-.38.22-.57.56-.57 1.03 0 .33.11.61.34.84.23.23.65.44 1.26.63l1.62.52c.83.26 1.44.62 1.82 1.08.38.46.57 1.01.57 1.65 0 .51-.1.98-.31 1.41-.21.43-.5.8-.89 1.1-.39.3-.85.53-1.38.69-.54.16-1.13.24-1.78.24z"/>
+                <path fill="#FF9900" d="M21.43 18.67C18.84 20.58 15.08 21.6 11.84 21.6c-4.54 0-8.63-1.68-11.72-4.48-.24-.22-.03-.52.27-.35 3.34 1.94 7.47 3.11 11.73 3.11 2.88 0 6.04-.6 8.95-1.83.44-.19.81.29.36.62z"/>
+                <path fill="#FF9900" d="M22.51 17.44c-.33-.42-2.19-.2-3.03-.1-.25.03-.29-.19-.06-.35 1.48-1.04 3.91-.74 4.19-.39.28.35-.08 2.78-1.46 3.94-.21.18-.42.08-.32-.15.31-.78 1.01-2.52.68-2.95z"/>
+              </svg>
+              <span class="text-sm font-semibold">AWS</span>
+            </div>
+            <!-- IBM -->
+            <div class="flex items-center gap-2.5 opacity-85 hover:opacity-100 transition-opacity">
+              <svg class="w-8 h-5 flex-shrink-0" viewBox="0 0 1075 401" aria-hidden="true">
+                <path fill="#1F70C1" d="M0 0h129.1v53.3H0V0zm289.2 0H433v53.3H289.2V0zm51.7 88.6h92.1v44.2h-92.1V88.6zm-341 39.5h129.1v44.2H0V128.1zm289.2 0H415v44.2H289.2V128.1zm51.7 88.5h92.1v44.3h-92.1v-44.3zm-341 39.6h129.1v44.2H0v-44.2zm289.2 0H428v44.2H289.2v-44.2zm51.7 88.5h92.1V389h-92.1v-44.3zM0 344.7h129.1V389H0v-44.3zm522.6-344.7h101.4v44.2H522.6V0zm249.2 0h101.4v44.2H771.8V0zm-152 88.6h90.8v44.2h-90.8V88.6zm249.2 0h90.8v44.2h-90.8V88.6zm-249.2 87h101.4v44.3H622.6v-44.3zm249.2 0h101.4v44.3H871.8v-44.3zm-152 88.5h90.8v44.3h-90.8v-44.3zm249.2 0h90.8v44.3h-90.8v-44.3zm-249.2 87.1h101.4V389H622.6v-44.3zm249.2 0h101.4V389H871.8v-44.3zM474.3 0h40.9V389h-40.9V0zm256.7 0h40.8V389h-40.8V0zm256.6 0h43.4V389h-43.4V0z"/>
+              </svg>
+              <span class="text-sm font-semibold">IBM</span>
+            </div>
+            <!-- IEEE Xplore -->
+            <div class="flex items-center gap-2.5 opacity-85 hover:opacity-100 transition-opacity">
+              <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#00629B" d="M8.004 4.542h1.469v5.301H8.004zm2.24 0h4.037v1.028h-2.57v1.094h2.365v1.028H11.71V9.84h2.57v1.028h-4.038zm4.86 0h4.037v1.028h-2.57v1.094h2.363v1.028H16.57V9.84h2.569v1.028h-4.037zm4.859 0H24v1.028h-2.569v1.094h2.364v1.028H21.43V9.84H24v1.028h-4.038zM11.73 3.61c.205-.168.5-.32.734-.137.223.16.437.324.652.51.018.012.039.036.05.048.5.445.994.933 1.397 1.447.114.15.235.293.28.469a.417.417 0 0 1-.065.253c-.342.509-.794.996-1.243 1.413-.39.347-.764.728-1.208.96-.146.069-.31-.01-.432-.097-.602-.425-1.142-.956-1.653-1.506-.236-.29-.506-.555-.639-.887-.036-.131.021-.243.086-.343a10.122 10.122 0 0 1 1.405-1.592l.034-.02c.19-.182.404-.361.61-.518zm-.6 5.875c.527.524 1.085.986 1.685 1.394l.02.003a.308.308 0 0 0 .137.226c-.003.194-.226.233-.343.336a13.269 13.269 0 0 1-3.034 3.06l-.066.067c-.067.04-.153.024-.223 0a.193.193 0 0 1-.156-.187c-.183-.283-.415-.548-.613-.813-.118-.118-.215-.243-.335-.37a13.061 13.061 0 0 1-2.234-1.94c-.056-.057-.104-.132-.078-.223.025-.101.141-.161.22-.222.993-.682 1.904-1.572 2.673-2.525l.48-.624c.064-.049.148-.09.227-.056.035.01.076.042.108.062l.266.376c.205.289.475.54.684.827l.582.609zm.685-6.795c-.743.523-1.42 1.137-2.035 1.92-.128.165-.256.331-.383.498-.073.097-.156.208-.22.316-.279.467-.531.95-.765 1.442-.047.098-.106.21-.106.32 0 .144.075.286.177.369.349.288.694.582 1.042.871.36.299.722.597 1.083.896.381.317.763.633 1.144.95.421.35.843.701 1.265 1.05.358.298.717.596 1.076.894.248.206.495.412.743.618.118.098.283.212.433.208.16-.003.295-.125.395-.237.428-.475.836-.967 1.224-1.472.434-.567.842-1.155 1.226-1.758.336-.535.65-1.084.945-1.642.062-.12.133-.254.133-.392 0-.138-.071-.272-.133-.392-.295-.558-.609-1.107-.945-1.642-.384-.603-.792-1.191-1.226-1.758-.388-.505-.796-.997-1.224-1.472-.1-.112-.235-.234-.395-.237-.15-.004-.315.11-.433.208-.248.206-.495.412-.743.618-.359.298-.718.596-1.076.894-.422.349-.844.7-1.265 1.05-.381.317-.763.633-1.144.95-.361.299-.723.597-1.083.896-.348.289-.693.583-1.042.871-.102.083-.177.225-.177.369 0 .11.059.222.106.32.234.492.486.975.765 1.442.064.108.147.219.22.316.127.167.255.333.383.498.615.783 1.292 1.397 2.035 1.92Z"/>
+              </svg>
+              <span class="text-sm font-semibold">IEEE Xplore</span>
+            </div>
+            <!-- Scopus -->
+            <div class="flex items-center gap-2.5 opacity-85 hover:opacity-100 transition-opacity">
+              <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#E9711C" d="M24 19.059l-.14-1.777c-1.426.772-2.945 1.076-4.465 1.076-3.319 0-5.96-2.782-5.96-6.475 0-3.903 2.595-6.31 5.633-6.31 1.917 0 3.39.303 4.792 1.075L24 4.895c-1.286-.608-2.337-.889-4.698-.889-4.534 0-7.97 3.53-7.97 8.017 0 5.12 4.09 7.924 7.9 7.924 1.916 0 3.506-.257 4.768-.888zm-14.954-3.46c0-2.22-1.964-3.225-3.857-4.347C3.716 10.364 2.15 9.756 2.15 8.12c0-1.215.889-2.548 2.642-2.548 1.519 0 2.57.234 3.903 1.029l.117-1.847c-1.239-.514-2.127-.748-4.137-.748C1.8 4.006.047 5.876.047 8.26c0 2.384 2.103 3.413 4.02 4.581 1.426.865 2.922 1.45 2.922 2.992 0 1.496-1.333 2.571-2.922 2.571-1.566 0-2.594-.35-3.786-1.075L0 19.176c1.215.56 2.454.818 4.16.818 2.385 0 4.885-1.473 4.885-4.395z"/>
+              </svg>
+              <span class="text-sm font-semibold">Scopus</span>
+            </div>
+            <!-- Alibaba Cloud -->
+            <div class="flex items-center gap-2.5 opacity-85 hover:opacity-100 transition-opacity">
+              <svg class="w-6 h-5 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#FF6A00" d="M14.752 4.64h5.274C22.242 4.64 24 6.475 24 8.691V15.8a3.947 3.947 0 01-3.974 3.975h-5.274l1.299-1.835 3.822-1.222c.688-.23 1.146-.918 1.146-1.605v-5.81c0-.687-.458-1.375-1.146-1.605L16.05 6.475l-1.3-1.835zM2.98 15.111c0 .688.46 1.376 1.147 1.606l3.822 1.146 1.3 1.835H3.974A3.947 3.947 0 010 15.723V8.69c0-2.216 1.758-4.05 3.975-4.05h5.273L7.95 6.474 4.127 7.697c-.688.23-1.146.918-1.146 1.606v5.808z"/>
+                <path fill="#FF6A00" d="M16.051 11.213H8.025v1.835h8.026v-1.835z"/>
+              </svg>
+              <span class="text-sm font-semibold">Alibaba Cloud</span>
+            </div>
+            <!-- Fortinet -->
+            <div class="flex items-center gap-2.5 opacity-85 hover:opacity-100 transition-opacity">
+              <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#EE3124" d="M2.4 10.228h5.43v3.563H2.4zm6.932-5.064h5.335v3.562H9.332zm0 10.109h5.335v3.563H9.332zm6.817-5.045H21.6v3.563h-5.45zM4.633 5.164C3.498 5.45 2.612 6.722 2.4 8.337v.405h5.43V5.163zM2 15.273v.443c.192 1.541 1.021 2.773 2.099 3.12h3.35v-3.563zm19.2-6.548V8.32c-.212-1.598-1.097-2.87-2.233-3.178h-3.216v3.563h5.45zM19.501 18.856c1.06-.367 1.89-1.58 2.099-3.12v-.443h-5.45v3.563z"/>
+              </svg>
+              <span class="text-sm font-semibold">Fortinet</span>
+            </div>
+            <!-- SINTA & DJKI -->
+            <div class="flex items-center gap-2 opacity-85 hover:opacity-100 transition-opacity">
+              <div class="flex items-center -space-x-1 flex-shrink-0">
+                <span class="w-6 h-6 rounded-md bg-white p-0.5 ring-1 ring-black/[0.08] flex items-center justify-center overflow-hidden">
+                  <img src="https://sinta.kemdiktisaintek.go.id/public/assets/img/brand_sinta.png" alt="Logo SINTA" class="w-full h-full object-contain" onerror="this.style.display='none'" />
+                </span>
+                <span class="w-6 h-6 rounded-md bg-white p-0.5 ring-1 ring-black/[0.08] flex items-center justify-center overflow-hidden">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Logo_DJKI_Kemenkumham.png" alt="Logo DJKI" class="w-full h-full object-contain" onerror="this.style.display='none'" />
+                </span>
+              </div>
+              <span class="text-sm font-semibold">SINTA &amp; DJKI</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01. RISET & PUBLIKASI -->
+      <section id="story-publikasi" class="story-chapter scroll-mt-24">
+        <div
+          class="cert-card reveal-item relative overflow-hidden bg-white dark:bg-[#1C1C1E] rounded-[32px] p-6 sm:p-10 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div
+            class="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-[#0071E3]/[0.05] blur-3xl pointer-events-none">
+          </div>
+          <span
+            class="hidden sm:block absolute top-4 right-8 text-[110px] font-bold tracking-tighter text-[#1D1D1F]/[0.03] dark:text-white/[0.03] select-none pointer-events-none leading-none">01</span>
+
+          <div class="lg:col-span-6 space-y-4 relative z-10">
+            <span
+              class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-[#0071E3]/10 text-[#0071E3] dark:text-[#2997FF]">01
+              • BABAK PERTAMA: RISET TERAPAN</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight">21 Publikasi Ilmiah
+              di Panggung Akademik Global</h2>
+            <p class="text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed">
+              Segalanya bermula dari sebuah pertanyaan mendasar di meja laboratorium: bagaimana kecerdasan buatan dapat
+              bekerja presisi tanpa mengorbankan privasi data penggunanya? Dari rasa ingin tahu itulah lahir <strong
+                class="text-[#1D1D1F] dark:text-white font-semibold">21 artikel ilmiah peer-reviewed</strong> yang
+              mengupas <strong class="text-[#1D1D1F] dark:text-white font-semibold">Federated Learning</strong>, <strong
+                class="text-[#1D1D1F] dark:text-white font-semibold">Bio-inspired Computing</strong>, dan <strong
+                class="text-[#1D1D1F] dark:text-white font-semibold">Industrial IoT</strong> — menembus indeks
+              internasional <strong class="text-[#1D1D1F] dark:text-white font-semibold">Scopus (Q1–Q4)</strong>,
+              <strong class="text-[#1D1D1F] dark:text-white font-semibold">IEEE Xplore</strong>, dan <strong
+                class="text-[#1D1D1F] dark:text-white font-semibold">Sinta</strong>.
+            </p>
+            <div class="grid grid-cols-3 gap-2.5 pt-1">
+              <div
+                class="p-3 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E]/70 border border-black/[0.04] dark:border-white/[0.06]">
+                <div class="text-lg font-bold text-[#1D1D1F] dark:text-white">12</div>
+                <div class="text-[11px] text-[#6E6E73] dark:text-[#8E8E93]">Scopus Q1–Q4</div>
+              </div>
+              <div
+                class="p-3 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E]/70 border border-black/[0.04] dark:border-white/[0.06]">
+                <div class="text-lg font-bold text-[#1D1D1F] dark:text-white">4</div>
+                <div class="text-[11px] text-[#6E6E73] dark:text-[#8E8E93]">IEEE Xplore</div>
+              </div>
+              <div
+                class="p-3 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E]/70 border border-black/[0.04] dark:border-white/[0.06]">
+                <div class="text-lg font-bold text-[#1D1D1F] dark:text-white">4</div>
+                <div class="text-[11px] text-[#6E6E73] dark:text-[#8E8E93]">Sinta Nasional</div>
+              </div>
+            </div>
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <button onclick="openStoryModal('publikasi')"
+                class="px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95">Baca
+                Selengkapnya</button>
+              <a href="publikasi.html"
+                class="text-xs font-semibold text-[#0071E3] dark:text-[#2997FF] hover:underline">Lihat 21 Publikasi
+                &rarr;</a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 relative z-10">
+            <div
+              class="aspect-[16/10] rounded-[22px] overflow-hidden bg-[#F5F5F7] dark:bg-[#141416] ring-1 ring-black/[0.05] dark:ring-white/[0.08] cursor-pointer group relative"
+              onclick="openSectionGallery('publikasi', 0)">
+              <img src="assets-2-landing-page/Publikasi/Dokumentasi 1.jpg" alt="Dokumentasi Publikasi"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                loading="lazy" />
+              <div
+                class="absolute bottom-3 left-3 px-3 py-1.5 rounded-full bg-white/85 dark:bg-[#1C1C1E]/85 backdrop-blur-md text-[11px] font-medium text-[#1D1D1F] dark:text-white shadow-sm">
+                Peer-Reviewed Conference &amp; Journal</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NARRATIVE BEAT 01 -> 02 -->
+      <div class="story-beat py-8 sm:py-14 flex flex-col items-center text-center max-w-3xl mx-auto px-4">
+        <div class="apple-story-thread h-10 mb-5"></div>
+        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-[#1D1D1F] dark:text-white leading-snug">
+          Namun riset terbaik tak pernah berhenti di atas kertas.<br />
+          <span class="text-[#86868B] dark:text-[#A1A1A6] font-medium">Gagasan itu kami uji langsung di panggung
+            nasional.</span>
+        </h3>
+        <div class="apple-story-thread h-10 mt-5"></div>
+      </div>
+
+      <!-- 02. BELMAWA LIDM -->
+      <section id="story-lidm" class="story-chapter scroll-mt-24">
+        <div
+          class="cert-card reveal-item relative overflow-hidden bg-white dark:bg-[#1C1C1E] rounded-[32px] p-6 sm:p-10 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm space-y-6">
+          <div
+            class="absolute -bottom-24 -right-24 w-72 h-72 rounded-full bg-amber-500/[0.06] blur-3xl pointer-events-none">
+          </div>
+          <span
+            class="hidden sm:block absolute top-4 right-8 text-[110px] font-bold tracking-tighter text-[#1D1D1F]/[0.03] dark:text-white/[0.03] select-none pointer-events-none leading-none">02</span>
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 relative z-10">
+            <div class="max-w-3xl space-y-3">
+              <span
+                class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-amber-500/10 text-amber-700 dark:text-amber-400">02
+                • BELMAWA KEMDIKBUDRISTEK</span>
+              <h2 class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight">Juara 2 Nasional
+                Belmawa LIDM 2025</h2>
+              <p class="text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed">
+                Membawa inovasi kecerdasan buatan untuk dunia pendidikan ke ajang paling prestisius mahasiswa Indonesia:
+                <strong class="text-[#1D1D1F] dark:text-white font-semibold">Lomba Inovasi Digital Mahasiswa (LIDM)
+                  2025</strong>. Melewati seleksi nasional yang ketat dan presentasi langsung di hadapan dewan juri
+                Kemdikbudristek, karya kami berhasil meraih <strong
+                  class="text-[#1D1D1F] dark:text-white font-semibold">Juara 2 Nasional</strong> Divisi Inovasi
+                Teknologi Digital Pendidikan.
+              </p>
+            </div>
+            <button onclick="openStoryModal('lidm')"
+              class="px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95 self-start lg:self-auto flex-shrink-0">Baca
+              Selengkapnya</button>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 relative z-10">
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('lidm', 0)">
+              <img src="assets-2-landing-page/LIDM (Lomba Inovasi Digital Mahasiswa)/Dokumentasi 1.png"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('lidm', 1)">
+              <img src="assets-2-landing-page/LIDM (Lomba Inovasi Digital Mahasiswa)/Dokumentasi 2.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('lidm', 2)">
+              <img src="assets-2-landing-page/LIDM (Lomba Inovasi Digital Mahasiswa)/Dokumentasi 3.JPG"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NARRATIVE BEAT 02 -> 03 -->
+      <div class="story-beat py-8 sm:py-14 flex flex-col items-center text-center max-w-3xl mx-auto px-4">
+        <div class="apple-story-thread h-10 mb-5"></div>
+        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-[#1D1D1F] dark:text-white leading-snug">
+          Satu pencapaian nasional menjadi pemantik.<br />
+          <span class="text-[#86868B] dark:text-[#A1A1A6] font-medium">Untuk terus menantang diri di kompetisi lintas
+            negara.</span>
+        </h3>
+        <div class="apple-story-thread h-10 mt-5"></div>
+      </div>
+
+      <!-- 03. LOMBA & KOMPETISI (21 PRESTASI + INTERACTIVE FILTER HIGHLIGHT) -->
+      <section id="story-lomba" class="story-chapter scroll-mt-24">
+        <div
+          class="cert-card reveal-item relative overflow-hidden bg-white dark:bg-[#1C1C1E] rounded-[32px] p-6 sm:p-10 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm space-y-6">
+          <span
+            class="hidden sm:block absolute top-4 right-8 text-[110px] font-bold tracking-tighter text-[#1D1D1F]/[0.03] dark:text-white/[0.03] select-none pointer-events-none leading-none">03</span>
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 relative z-10">
+            <div class="max-w-3xl space-y-3">
+              <span
+                class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-[#0071E3]/10 text-[#0071E3] dark:text-[#2997FF]">03
+                • PRESTASI KOMPETISI</span>
+              <h2 class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight">21 Penghargaan
+                Lomba Nasional &amp; Internasional</h2>
+              <p class="text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed">
+                Kemenangan di LIDM memicu semangat untuk terus menguji ketajaman arsitektur AI kami di arena global.
+                Setiap hackathon menuntut eksekusi cepat, ketahanan teknis, dan solusi nyata — berbuah <strong
+                  class="text-[#1D1D1F] dark:text-white font-semibold">21 penghargaan resmi</strong>.
+              </p>
+            </div>
+            <div class="flex items-center gap-3 flex-shrink-0">
+              <button onclick="openStoryModal('lomba')"
+                class="px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95">Baca
+                Selengkapnya</button>
+              <a href="kompetisi.html"
+                class="text-xs font-semibold text-[#0071E3] dark:text-[#2997FF] hover:underline">Lihat 21 Prestasi
+                &rarr;</a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 relative z-10">
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('lomba', 0)"><img
+                src="assets-2-landing-page/Lomba/Dokumentasi 1.png"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('lomba', 1)"><img
+                src="assets-2-landing-page/Lomba/Dokumentasi 2.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('lomba', 2)"><img
+                src="assets-2-landing-page/Lomba/Dokumentasi 3.jpeg"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NARRATIVE BEAT 03 -> 04 -->
+      <div class="story-beat py-8 sm:py-14 flex flex-col items-center text-center max-w-3xl mx-auto px-4">
+        <div class="apple-story-thread h-10 mb-5"></div>
+        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-[#1D1D1F] dark:text-white leading-snug">
+          Di tengah padatnya riset dan perlombaan,<br />
+          <span class="text-[#86868B] dark:text-[#A1A1A6] font-medium">pemahaman terdalam justru lahir saat membimbing
+            sesama.</span>
+        </h3>
+        <div class="apple-story-thread h-10 mt-5"></div>
+      </div>
+
+      <!-- 04. ASISTEN PRAKTIKUM & LABORATORIUM -->
+      <section id="story-asprak" class="story-chapter scroll-mt-24">
+        <div
+          class="cert-card reveal-item relative overflow-hidden bg-white dark:bg-[#1C1C1E] rounded-[32px] p-6 sm:p-10 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div
+            class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-emerald-500/[0.05] blur-3xl pointer-events-none">
+          </div>
+          <span
+            class="hidden sm:block absolute top-4 right-8 text-[110px] font-bold tracking-tighter text-[#1D1D1F]/[0.03] dark:text-white/[0.03] select-none pointer-events-none leading-none">04</span>
+
+          <div class="lg:col-span-6 grid grid-cols-3 gap-3 order-2 lg:order-1 relative z-10">
+            <div
+              class="aspect-[3/4] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('asprak_foto', 0)">
+              <img src="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Dokumentasi 1.jpeg"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+            <div
+              class="aspect-[3/4] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('asprak_foto', 1)">
+              <img src="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Dokumentasi 2.jpeg"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+            <div
+              class="aspect-[3/4] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('asprak_foto', 2)">
+              <img src="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Dokumentasi 3.jpeg"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+          </div>
+          <div class="lg:col-span-6 space-y-4 order-1 lg:order-2 relative z-10">
+            <span
+              class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">04
+              • MENGAJAR &amp; MEMBIMBING</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight">Aktif Mengajar
+              sebagai Asisten Praktikum &amp; Laboratorium</h2>
+            <p class="text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed">
+              Ilmu yang kuat adalah ilmu yang dibagikan. Selama perkuliahan, saya dipercaya membimbing mahasiswa dalam
+              <strong class="text-[#1D1D1F] dark:text-white font-semibold">6 kelas praktikum dan laboratorium</strong> —
+              membantu adik tingkat memahami fondasi pemrograman, struktur data, hingga arsitektur jaringan secara
+              langsung di ruang lab.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 rounded-full text-[11px] font-medium bg-[#F5F5F7] dark:bg-[#2C2C2E] text-[#515154] dark:text-[#A1A1A6]">Core
+                Programming</span>
+              <span
+                class="px-3 py-1 rounded-full text-[11px] font-medium bg-[#F5F5F7] dark:bg-[#2C2C2E] text-[#515154] dark:text-[#A1A1A6]">Struktur
+                Data (SD &amp; TI)</span>
+              <span
+                class="px-3 py-1 rounded-full text-[11px] font-medium bg-[#F5F5F7] dark:bg-[#2C2C2E] text-[#515154] dark:text-[#A1A1A6]">Jaringan
+                Komputer</span>
+              <span
+                class="px-3 py-1 rounded-full text-[11px] font-medium bg-[#F5F5F7] dark:bg-[#2C2C2E] text-[#515154] dark:text-[#A1A1A6]">Algoritma
+                &amp; Pemrograman</span>
+            </div>
+            <div class="pt-2">
+              <button onclick="openStoryModal('asprak')"
+                class="px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95">Baca
+                Selengkapnya</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NARRATIVE BEAT 04 -> 05 -->
+      <div class="story-beat py-8 sm:py-14 flex flex-col items-center text-center max-w-3xl mx-auto px-4">
+        <div class="apple-story-thread h-10 mb-5"></div>
+        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-[#1D1D1F] dark:text-white leading-snug">
+          Ilmu yang matang harus menyentuh kehidupan nyata.<br />
+          <span class="text-[#86868B] dark:text-[#A1A1A6] font-medium">Membawa teknologi langsung ke sekolah inklusi dan
+            desa.</span>
+        </h3>
+        <div class="apple-story-thread h-10 mt-5"></div>
+      </div>
+
+      <!-- 05. PENGABDIAN MASYARAKAT (3 PROGRAM INTERAKTIF) -->
+      <section id="story-abdimas" class="story-chapter scroll-mt-24">
+        <div
+          class="cert-card reveal-item relative overflow-hidden bg-white dark:bg-[#1C1C1E] rounded-[32px] p-6 sm:p-10 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm space-y-6">
+          <div
+            class="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-purple-500/[0.05] blur-3xl pointer-events-none">
+          </div>
+          <span
+            class="hidden sm:block absolute top-4 right-8 text-[110px] font-bold tracking-tighter text-[#1D1D1F]/[0.03] dark:text-white/[0.03] select-none pointer-events-none leading-none">05</span>
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 relative z-10">
+            <div class="max-w-3xl space-y-3">
+              <span
+                class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-purple-500/10 text-purple-700 dark:text-purple-400">05
+                • PENGABDIAN MASYARAKAT</span>
+              <h2 class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight">3 Program
+                Pengabdian Masyarakat Berdampak Nyata</h2>
+              <p class="text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed">
+                Teknologi menemukan makna tertingginya ketika hadir di tengah masyarakat. Bersama tim dosen dan
+                mahasiswa, saya turun ke lapangan dalam <strong class="text-[#1D1D1F] dark:text-white font-semibold">3
+                  misi sosial</strong> — mulai dari pendidikan anak berkebutuhan khusus, digitalisasi administrasi desa,
+                hingga pertanian cerdas berbasis IoT yang seluruhnya diliput media nasional.
+              </p>
+            </div>
+            <button onclick="openStoryModal('abdimas')"
+              class="px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95 self-start lg:self-auto flex-shrink-0">Baca
+              Kisah 3 Pengabdian &amp; Berita</button>
+          </div>
+
+          <!-- 3 Location Mini Cards inside Section 05 -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 relative z-10">
+            <div
+              class="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E]/70 border border-black/[0.04] dark:border-white/[0.06] space-y-1.5">
+              <div class="text-sm font-bold text-[#1D1D1F] dark:text-white">SLB Bina Mandiri Surabaya</div>
+              <p class="text-xs text-[#6E6E73] dark:text-[#8E8E93]">Aplikasi literasi adaptif untuk anak kesulitan
+                belajar.</p>
+            </div>
+            <div
+              class="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E]/70 border border-black/[0.04] dark:border-white/[0.06] space-y-1.5">
+              <div class="text-sm font-bold text-[#1D1D1F] dark:text-white">Desa Grabagan, Sidoarjo</div>
+              <p class="text-xs text-[#6E6E73] dark:text-[#8E8E93]">Sistem surat-menyurat digital &amp; tata ruang
+                SIREGA.</p>
+            </div>
+            <div
+              class="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E]/70 border border-black/[0.04] dark:border-white/[0.06] space-y-1.5">
+              <div class="text-sm font-bold text-[#1D1D1F] dark:text-white">Desa Sarirogo, Sidoarjo</div>
+              <p class="text-xs text-[#6E6E73] dark:text-[#8E8E93]">Sistem irigasi tetes otomatis berbasis IoT &amp; AI.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 relative z-10">
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('abdimas_main', 0)">
+              <img
+                src="assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 1 - PENGEMBANGAN APLIKASI MEDIA PEMBELAJARAN UNTUK ANAK KESULITAN BELAJAR PADA SLB BINA MANDIRI SURABAYA/Dokumentasi 1.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('abdimas_main', 1)">
+              <img
+                src="assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 1 - PENGEMBANGAN APLIKASI MEDIA PEMBELAJARAN UNTUK ANAK KESULITAN BELAJAR PADA SLB BINA MANDIRI SURABAYA/Dokumentasi 2.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('abdimas_main', 2)">
+              <img
+                src="assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 2 - PENGABDIAN MASYARAKAT PEMBUATAN APLIKASI SURAT MENYURAT DIGITAL DESA GRABAGAN, TULANGAN, SIDOARJO/Dokumentasi 1.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NARRATIVE BEAT 05 -> 06 -->
+      <div class="story-beat py-8 sm:py-14 flex flex-col items-center text-center max-w-3xl mx-auto px-4">
+        <div class="apple-story-thread h-10 mb-5"></div>
+        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-[#1D1D1F] dark:text-white leading-snug">
+          Kolaborasi intensif bersama praktisi teknologi,<br />
+          <span class="text-[#86868B] dark:text-[#A1A1A6] font-medium">mengasah ketajaman rekayasa AI dan IoT
+            terpadu.</span>
+        </h3>
+        <div class="apple-story-thread h-10 mt-5"></div>
+      </div>
+
+      <!-- 06. AI VOLUTION (FULL WIDTH) -->
+      <section id="story-aivolution" class="story-chapter scroll-mt-24">
+        <div
+          class="cert-card reveal-item relative overflow-hidden bg-white dark:bg-[#1C1C1E] rounded-[32px] p-6 sm:p-10 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div
+            class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-cyan-500/[0.05] blur-3xl pointer-events-none">
+          </div>
+          <span
+            class="hidden sm:block absolute top-4 right-8 text-[110px] font-bold tracking-tighter text-[#1D1D1F]/[0.03] dark:text-white/[0.03] select-none pointer-events-none leading-none">06</span>
+
+          <div class="lg:col-span-6 space-y-4 relative z-10">
+            <span
+              class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-cyan-500/10 text-cyan-700 dark:text-cyan-400">06
+              • PROGRAM AKSELERASI AI</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight">AI Volution</h2>
+            <p class="text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed">
+              Terlibat aktif dalam program akselerasi dan kolaborasi kecerdasan buatan <strong
+                class="text-[#1D1D1F] dark:text-white font-semibold">AI Volution</strong> — merancang, melatih, dan
+              mempresentasikan solusi AI aplikatif guna menjawab tantangan transformasi digital di industri modern.
+            </p>
+            <div class="pt-2">
+              <button onclick="openStoryModal('aivolution')"
+                class="px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95">Baca
+                Selengkapnya &amp; Sertifikat</button>
+            </div>
+          </div>
+          <div class="lg:col-span-6 grid grid-cols-2 gap-4 relative z-10">
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('aivolution', 0)"><img
+                src="assets-2-landing-page/AI Volution/Dokumentasi 1.JPEG"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('aivolution', 1)"><img
+                src="assets-2-landing-page/AI Volution/Dokumentasi 2.JPG"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NARRATIVE BEAT 06 -> 07 -->
+      <div class="story-beat py-8 sm:py-14 flex flex-col items-center text-center max-w-3xl mx-auto px-4">
+        <div class="apple-story-thread h-10 mb-5"></div>
+        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-[#1D1D1F] dark:text-white leading-snug">
+          Dari kolaborasi AI menuju panggung inovasi industri.<br />
+          <span class="text-[#86868B] dark:text-[#A1A1A6] font-medium">Menyatukan IoT dan kecerdasan buatan hingga Top 5
+            Nasional.</span>
+        </h3>
+        <div class="apple-story-thread h-10 mt-5"></div>
+      </div>
+
+      <!-- 07. SAMSUNG INNOVATION CAMPUS BATCH 5 (FULL WIDTH) -->
+      <section id="story-sic" class="story-chapter scroll-mt-24">
+        <div
+          class="cert-card reveal-item relative overflow-hidden bg-white dark:bg-[#1C1C1E] rounded-[32px] p-6 sm:p-10 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div
+            class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-indigo-500/[0.05] blur-3xl pointer-events-none">
+          </div>
+          <span
+            class="hidden sm:block absolute top-4 right-8 text-[110px] font-bold tracking-tighter text-[#1D1D1F]/[0.03] dark:text-white/[0.03] select-none pointer-events-none leading-none">07</span>
+
+          <div class="lg:col-span-6 grid grid-cols-2 gap-4 order-2 lg:order-1 relative z-10">
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('sic', 0)">
+              <img src="assets-2-landing-page/Samsung Innovation Campus Batch 5/Dokumentasi 1.JPEG"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+            <div
+              class="aspect-[16/10] rounded-[18px] overflow-hidden cursor-pointer group ring-1 ring-black/[0.04] dark:ring-white/[0.06]"
+              onclick="openSectionGallery('sic', 1)">
+              <img src="assets-2-landing-page/Samsung Innovation Campus Batch 5/Dokumentasi 2.png"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy" /></div>
+          </div>
+          <div class="lg:col-span-6 space-y-4 order-1 lg:order-2 relative z-10">
+            <span
+              class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-indigo-500/10 text-indigo-700 dark:text-indigo-400">07
+              • SAMSUNG INNOVATION CAMPUS</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight">Top 5 Nasional
+              Samsung Innovation Campus Batch 5</h2>
+            <p class="text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed">
+              Bersaing dengan ratusan tim dari seluruh Indonesia, kami menuntaskan seluruh tahap seleksi hingga berhasil
+              menembus jajaran <strong class="text-[#1D1D1F] dark:text-white font-semibold">Top 5 Nasional Samsung
+                Innovation Campus Batch 5</strong> melalui prototipe sistem IoT dan kecerdasan buatan terintegrasi.
+            </p>
+            <div class="pt-2">
+              <button onclick="openStoryModal('sic')"
+                class="px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95">Baca
+                Selengkapnya</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NARRATIVE BEAT 07 -> 08 -->
+      <div class="story-beat py-8 sm:py-14 flex flex-col items-center text-center max-w-3xl mx-auto px-4">
+        <div class="apple-story-thread h-10 mb-5"></div>
+        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-[#1D1D1F] dark:text-white leading-snug">
+          Dari purwarupa kompetisi ke sistem siap pakai.<br />
+          <span class="text-[#86868B] dark:text-[#A1A1A6] font-medium">Merancang produk kecerdasan buatan yang berjalan
+            nyata di tangan pengguna.</span>
+        </h3>
+        <div class="apple-story-thread h-10 mt-5"></div>
+      </div>
+
+      <!-- 08. REKAYASA PRODUK & PROJEK AI (APPLE INTERACTIVE PRODUCT STUDIO) -->
+      <section id="story-projek" class="story-chapter scroll-mt-24">
+        <div
+          class="cert-card reveal-item relative overflow-hidden bg-white dark:bg-[#1C1C1E] rounded-[32px] p-6 sm:p-10 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm space-y-7">
+          <div
+            class="absolute -top-28 -left-24 w-80 h-80 rounded-full bg-[#0071E3]/[0.06] blur-3xl pointer-events-none">
+          </div>
+          <div
+            class="absolute -bottom-28 -right-24 w-80 h-80 rounded-full bg-[#30B0C7]/[0.05] blur-3xl pointer-events-none">
+          </div>
+          <span
+            class="hidden sm:block absolute top-4 right-8 text-[110px] font-bold tracking-tighter text-[#1D1D1F]/[0.03] dark:text-white/[0.03] select-none pointer-events-none leading-none">08</span>
+
+          <!-- Studio Header & Interactive Project Dropdown -->
+          <div class="flex flex-col xl:flex-row xl:items-end justify-between gap-5 relative z-20">
+            <div class="max-w-2xl space-y-3">
+              <span
+                class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-[#0071E3]/10 text-[#0071E3] dark:text-[#2997FF]">08
+                • REKAYASA PRODUK &amp; PROJEK AI</span>
+              <h2 class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight">Membangun Sistem
+                AI yang Siap Digunakan</h2>
+              <p class="text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed">
+                Gagasan riset diuji lewat rekayasa perangkat lunak utuh — mulai dari pemantau ergonomi desktop, analitik
+                CCTV industri, hingga mentor AI Socratik.
+              </p>
+            </div>
+
+            <!-- Apple Studio Project Dropdown -->
+            <div id="proj-dropdown-wrap" class="relative self-start xl:self-auto">
+              <button type="button" onclick="toggleProjDropdown()" id="proj-dropdown-btn" aria-haspopup="listbox" aria-expanded="false"
+                class="inline-flex items-center justify-between gap-3 min-w-[235px] px-4 py-2.5 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E]/90 border border-black/[0.06] dark:border-white/[0.1] hover:border-[#0071E3]/40 text-xs font-semibold text-[#1D1D1F] dark:text-white shadow-apple-sm transition-all active:scale-[0.98]">
+                <span class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-[#0071E3]"></span>
+                  <span id="proj-dropdown-label">01. EgroDesk</span>
+                </span>
+                <svg id="proj-dropdown-chevron" class="w-4 h-4 text-[#86868B] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+
+              <div id="proj-dropdown-menu" role="listbox"
+                class="hidden absolute left-0 xl:left-auto xl:right-0 mt-2 w-72 rounded-2xl bg-white/95 dark:bg-[#252528]/95 backdrop-blur-2xl border border-black/[0.08] dark:border-white/[0.12] shadow-apple-floating p-1.5 space-y-1 z-30">
+                <button type="button" onclick="selectStudioProject(0)" id="proj-opt-0"
+                  class="w-full text-left px-3 py-2.5 rounded-xl flex items-center justify-between gap-2 text-xs font-semibold bg-[#0071E3]/10 text-[#0071E3] dark:text-[#2997FF] transition-all">
+                  <div>
+                    <div>01. EgroDesk</div>
+                    <div class="text-[10px] font-normal opacity-80">Computer Vision • Desktop Ergonomi</div>
+                  </div>
+                  <span class="proj-opt-check text-xs">✓</span>
+                </button>
+                <button type="button" onclick="selectStudioProject(1)" id="proj-opt-1"
+                  class="w-full text-left px-3 py-2.5 rounded-xl flex items-center justify-between gap-2 text-xs font-medium text-[#1D1D1F] dark:text-white hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition-all">
+                  <div>
+                    <div>02. Industrial AI Vision</div>
+                    <div class="text-[10px] font-normal text-[#86868B]">Industrial AI • CCTV Monitoring</div>
+                  </div>
+                  <span class="proj-opt-check text-xs hidden">✓</span>
+                </button>
+                <button type="button" onclick="selectStudioProject(2)" id="proj-opt-2"
+                  class="w-full text-left px-3 py-2.5 rounded-xl flex items-center justify-between gap-2 text-xs font-medium text-[#1D1D1F] dark:text-white hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition-all">
+                  <div>
+                    <div>03. ThinkCode</div>
+                    <div class="text-[10px] font-normal text-[#86868B]">Socratic AI • Process-Based EdTech</div>
+                  </div>
+                  <span class="proj-opt-check text-xs hidden">✓</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Split Interactive Product Stage -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-9 items-center relative z-10">
+            <!-- Left: macOS App Window Frame & Screen Strip -->
+            <div class="lg:col-span-7 space-y-3.5">
+              <div
+                class="rounded-[22px] overflow-hidden border border-black/[0.08] dark:border-white/[0.12] bg-[#F5F5F7] dark:bg-[#141416] shadow-apple-md">
+                <!-- macOS Window Chrome -->
+                <div
+                  class="px-4 py-2.5 bg-white/85 dark:bg-[#252528]/90 backdrop-blur-md border-b border-black/[0.06] dark:border-white/[0.08] flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-1.5 flex-shrink-0">
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#FF5F56]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#FFBD2E]"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#27C93F]"></span>
+                  </div>
+                  <div id="proj-window-bar"
+                    class="px-3 py-1 rounded-full bg-black/[0.04] dark:bg-white/[0.06] text-[11px] font-mono text-[#515154] dark:text-[#A1A1A6] truncate max-w-[65%]">
+                    EgroDesk • Layar 1 dari 2
+                  </div>
+                  <div class="flex items-center gap-1 flex-shrink-0">
+                    <button onclick="stepStudioProject(-1)"
+                      class="w-6 h-6 rounded-full bg-black/[0.05] dark:bg-white/[0.08] hover:bg-[#0071E3] hover:text-white text-[#1D1D1F] dark:text-white flex items-center justify-center text-xs transition-colors"
+                      title="Projek Sebelumnya">&lsaquo;</button>
+                    <button onclick="stepStudioProject(1)"
+                      class="w-6 h-6 rounded-full bg-black/[0.05] dark:bg-white/[0.08] hover:bg-[#0071E3] hover:text-white text-[#1D1D1F] dark:text-white flex items-center justify-center text-xs transition-colors"
+                      title="Projek Berikutnya">&rsaquo;</button>
+                  </div>
+                </div>
+
+                <!-- Live Screenshot Viewport -->
+                <div onclick="openStudioGallery()"
+                  class="aspect-[16/10] bg-[#0F0F11] relative overflow-hidden cursor-pointer group">
+                  <img id="proj-stage-img" src="assets/Projek/EgroDesk/Cuplikan layar 2026-12-03 123603.png"
+                    alt="Pratinjau Projek"
+                    class="w-full h-full object-cover transition-all duration-500 group-hover:scale-[1.03]" />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-between p-4">
+                    <span
+                      class="px-3 py-1.5 rounded-full bg-white/95 text-[#1D1D1F] text-[11px] font-semibold shadow-md">Buka
+                      Galeri Layar Penuh &nearr;</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Interactive Screen Selector Filmstrip -->
+              <div id="proj-screen-strip" class="grid grid-cols-3 gap-2.5"></div>
+            </div>
+
+            <!-- Right: Dynamic Project Narrative & Architecture Highlights -->
+            <div id="proj-stage-info" class="lg:col-span-5 space-y-5 transition-all duration-300">
+              <div class="flex items-center justify-between gap-2">
+                <span id="proj-info-tag"
+                  class="px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-[#0071E3]/10 text-[#0071E3] dark:text-[#2997FF]">COMPUTER
+                  VISION • DESKTOP AI</span>
+                <span id="proj-info-counter" class="text-xs font-mono font-semibold text-[#86868B]">01 / 03</span>
+              </div>
+
+              <div class="space-y-2.5">
+                <h3 id="proj-info-title"
+                  class="text-xl sm:text-2xl font-bold text-[#1D1D1F] dark:text-white tracking-tight leading-snug">
+                  EgroDesk</h3>
+                <p id="proj-info-story" class="text-sm text-[#515154] dark:text-[#A1A1A6] leading-relaxed"></p>
+              </div>
+
+              <div id="proj-info-features" class="space-y-2"></div>
+
+              <div class="pt-1 flex flex-wrap items-center gap-3">
+                <button onclick="openActiveProjectModal()"
+                  class="px-4 py-2.5 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95">Baca
+                  Selengkapnya</button>
+                <a href="projek.html"
+                  class="px-4 py-2.5 rounded-full text-xs font-semibold bg-black/[0.05] dark:bg-white/[0.08] text-[#1D1D1F] dark:text-white hover:bg-black/[0.1] transition-all">Lihat
+                  Semua Projek &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NARRATIVE BEAT 08 -> 09 -->
+      <div class="story-beat py-8 sm:py-14 flex flex-col items-center text-center max-w-3xl mx-auto px-4">
+        <div class="apple-story-thread h-10 mb-5"></div>
+        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-[#1D1D1F] dark:text-white leading-snug">
+          Setiap perjalanan dibuktikan secara objektif.<br />
+          <span class="text-[#86868B] dark:text-[#A1A1A6] font-medium">Diuji dan divalidasi oleh sertifikasi industri
+            dunia.</span>
+        </h3>
+        <div class="apple-story-thread h-10 mt-5"></div>
+      </div>
+
+      <!-- 09. SERTIFIKASI INTERNASIONAL & INFINITE RIGHTWARD GALLERY -->
+      <section id="story-sertifikasi" class="story-chapter scroll-mt-24">
+        <div
+          class="cert-card reveal-item relative overflow-hidden bg-white dark:bg-[#1C1C1E] rounded-[32px] p-6 sm:p-10 border border-black/[0.05] dark:border-white/[0.08] apple-card-surface shadow-apple-sm space-y-8">
+          <div
+            class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-emerald-500/[0.05] blur-3xl pointer-events-none">
+          </div>
+          <span
+            class="hidden sm:block absolute top-4 right-8 text-[110px] font-bold tracking-tighter text-[#1D1D1F]/[0.03] dark:text-white/[0.03] select-none pointer-events-none leading-none">09</span>
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 relative z-10">
+            <div class="max-w-3xl space-y-3">
+              <span
+                class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">09
+                • LISENSI &amp; SERTIFIKASI GLOBAL</span>
+              <h2 class="text-2xl sm:text-3xl font-bold text-[#1D1D1F] dark:text-white tracking-tight">6 Sertifikasi
+                Internasional &amp; 249 Kredensial Pelatihan</h2>
+              <p class="text-sm sm:text-base text-[#515154] dark:text-[#A1A1A6] leading-relaxed">
+                Sebagai penutup fondasi kompetensi, seluruh keahlian AI, komputasi awan, dan keamanan siber divalidasi
+                melalui ujian resmi terawasi (<em
+                  class="not-italic font-medium text-[#1D1D1F] dark:text-white">proctored exam</em>) serta pelatihan
+                terstruktur dari principal teknologi global terkemuka.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 flex-shrink-0">
+              <button onclick="openStoryModal('sertifikasi')"
+                class="px-4 py-2.5 rounded-full text-xs font-semibold bg-[#0071E3] hover:bg-[#0077ED] text-white transition-all shadow-apple-sm active:scale-95">Baca
+                Selengkapnya</button>
+              <a href="sertifikasi.html"
+                class="px-4 py-2.5 rounded-full text-xs font-semibold bg-black/[0.05] dark:bg-white/[0.08] text-[#1D1D1F] dark:text-white hover:bg-black/[0.1] transition-all">Lihat
+                Sertifikasi &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Certified Principal & Platform Logos (Official Brand Logos) -->
+          <div class="relative z-10 flex flex-wrap items-center gap-3 sm:gap-4 pt-2">
+            <!-- Oracle -->
+            <div
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] text-xs font-semibold text-[#1D1D1F] dark:text-white">
+              <svg class="w-5 h-4 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#F80000"
+                  d="M16.412 4.412h-8.82a7.588 7.588 0 0 0-.008 15.176h8.828a7.588 7.588 0 0 0 0-15.176zm-.193 12.502H7.786a4.915 4.915 0 0 1 0-9.828h8.433a4.914 4.914 0 0 1 0 9.828z" />
+              </svg>
+              <span>Oracle</span>
+            </div>
+            <!-- Microsoft Azure -->
+            <div
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] text-xs font-semibold text-[#1D1D1F] dark:text-white">
+              <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 96 96" aria-hidden="true">
+                <path fill="#0078D4"
+                  d="M33.34 6.54h26.04l-27.03 80.1a4.15 4.15 0 0 1-3.94 2.81H8.15a4.14 4.14 0 0 1-3.93-5.47L29.4 9.38a4.15 4.15 0 0 1 3.94-2.83z" />
+                <path fill="#005BA1"
+                  d="M71.17 60.26H29.88a1.91 1.91 0 0 0-1.3 3.31l26.53 24.76a4.17 4.17 0 0 0 2.85 1.13h23.38z" />
+                <path fill="#3CCBF4"
+                  d="M66.6 9.36a4.14 4.14 0 0 0-3.93-2.82H33.65a4.15 4.15 0 0 1 3.93 2.82l25.18 74.62a4.15 4.15 0 0 1-3.93 5.48h29.02a4.15 4.15 0 0 0 3.93-5.48z" />
+              </svg>
+              <span>Microsoft Azure</span>
+            </div>
+            <!-- Alibaba Cloud -->
+            <div
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] text-xs font-semibold text-[#1D1D1F] dark:text-white">
+              <svg class="w-5 h-4 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#FF6A00"
+                  d="M14.752 4.64h5.274C22.242 4.64 24 6.475 24 8.691V15.8a3.947 3.947 0 01-3.974 3.975h-5.274l1.299-1.835 3.822-1.222c.688-.23 1.146-.918 1.146-1.605v-5.81c0-.687-.458-1.375-1.146-1.605L16.05 6.475l-1.3-1.835zM2.98 15.111c0 .688.46 1.376 1.147 1.606l3.822 1.146 1.3 1.835H3.974A3.947 3.947 0 010 15.723V8.69c0-2.216 1.758-4.05 3.975-4.05h5.273L7.95 6.474 4.127 7.697c-.688.23-1.146.918-1.146 1.606v5.808z" />
+                <path fill="#FF6A00" d="M16.051 11.213H8.025v1.835h8.026v-1.835z" />
+              </svg>
+              <span>Alibaba Cloud</span>
+            </div>
+            <!-- Fortinet -->
+            <div
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] text-xs font-semibold text-[#1D1D1F] dark:text-white">
+              <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#EE3124"
+                  d="M2.4 10.228h5.43v3.563H2.4zm6.932-5.064h5.335v3.562H9.332zm0 10.109h5.335v3.563H9.332zm6.817-5.045H21.6v3.563h-5.45zM4.633 5.164C3.498 5.45 2.612 6.722 2.4 8.337v.405h5.43V5.163zM2 15.273v.443c.192 1.541 1.021 2.773 2.099 3.12h3.35v-3.563zm19.2-6.548V8.32c-.212-1.598-1.097-2.87-2.233-3.178h-3.216v3.563h5.45zM19.501 18.856c1.06-.367 1.89-1.58 2.099-3.12v-.443h-5.45v3.563z" />
+              </svg>
+              <span>Fortinet</span>
+            </div>
+            <!-- AWS -->
+            <div
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] text-xs font-semibold text-[#1D1D1F] dark:text-white">
+              <svg class="w-6 h-4 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path class="fill-[#232F3E] dark:fill-white"
+                  d="M6.76 11.46c0 .44.05.79.13 1.06.09.27.21.56.37.87.06.09.08.18.08.26 0 .11-.07.22-.21.33l-.71.47c-.1.07-.2.1-.3.1-.12 0-.23-.05-.34-.16a3.48 3.48 0 0 1-.4-.52 8.7 8.7 0 0 1-.34-.65c-.86 1.01-1.94 1.52-3.24 1.52-.92 0-1.66-.26-2.21-.79-.55-.53-.83-1.24-.83-2.12 0-.94.33-1.7 1-2.28.67-.58 1.56-.87 2.68-.87.37 0 .75.03 1.15.09.4.06.81.14 1.24.26v-.85c0-.88-.18-1.5-.55-1.85-.37-.35-1-.53-1.89-.53-.41 0-.82.05-1.25.15-.43.1-.85.23-1.25.38a2.32 2.32 0 0 1-.4.15c-.09 0-.15-.04-.19-.11-.04-.08-.06-.19-.06-.34v-.51c0-.18.03-.31.08-.39.06-.08.16-.16.32-.24.4-.21.88-.38 1.43-.52.55-.14 1.14-.21 1.77-.21 1.35 0 2.34.31 2.97.92.63.61.94 1.53.94 2.77v3.63zm-3.51 1.77c.36 0 .74-.07 1.12-.2.38-.13.72-.37 1.01-.7.17-.2.3-.43.37-.68.07-.25.11-.55.11-.91v-.44a8.9 8.9 0 0 0-1-.18 7.5 7.5 0 0 0-1-.07c-.71 0-1.23.14-1.56.43-.33.29-.5.7-.5 1.23 0 .49.13.87.38 1.13.26.26.62.39 1.07.39zm7.18 1.27c-.19 0-.32-.03-.4-.1-.08-.07-.15-.2-.21-.4L7.48 6.45c-.06-.21-.09-.35-.09-.43 0-.17.09-.26.26-.26h1.11c.2 0 .34.03.42.1.08.07.14.2.2.4l1.67 6.59 1.55-6.59c.05-.21.11-.34.19-.4.09-.07.23-.1.43-.1h.9c.2 0 .34.03.42.1.09.07.15.2.2.4l1.57 6.67 1.72-6.67c.06-.21.13-.34.21-.4.08-.07.22-.1.41-.1h1.05c.18 0 .27.09.27.26 0 .05-.01.11-.02.18-.02.07-.04.16-.08.27L17.4 14c-.06.2-.13.33-.21.4-.09.07-.22.1-.4.1h-.97c-.2 0-.34-.03-.42-.1-.09-.07-.15-.2-.2-.4l-1.54-6.42L12.14 14c-.05.2-.11.33-.2.4-.08.07-.23.1-.43.1zm10.67.26c-.52 0-1.03-.06-1.54-.18a5.4 5.4 0 0 1-1.15-.38c-.16-.09-.27-.18-.32-.28a.65.65 0 0 1-.07-.3v-.55c0-.23.08-.34.25-.34.07 0 .14.01.21.04.07.03.17.07.29.12.4.18.83.32 1.3.42.47.1.93.15 1.39.15.73 0 1.29-.13 1.69-.39.4-.26.6-.63.6-1.11 0-.33-.1-.6-.31-.82-.21-.22-.59-.41-1.15-.59l-1.66-.52c-.84-.27-1.46-.65-1.85-1.16-.4-.5-.6-1.08-.6-1.72 0-.5.11-.95.32-1.35.22-.4.51-.73.88-1 .37-.27.8-.48 1.28-.62.48-.14.99-.21 1.53-.21.27 0 .54.02.81.05.27.03.52.08.76.14.23.06.45.13.65.21.2.08.35.16.47.24.16.1.27.2.33.29.06.1.09.22.09.36v.5c0 .23-.08.35-.25.35-.09 0-.23-.05-.42-.14-.63-.29-1.33-.44-2.12-.44-.66 0-1.18.11-1.56.33-.38.22-.57.56-.57 1.03 0 .33.11.61.34.84.23.23.65.44 1.26.63l1.62.52c.83.26 1.44.62 1.82 1.08.38.46.57 1.01.57 1.65 0 .51-.1.98-.31 1.41-.21.43-.5.8-.89 1.1-.39.3-.85.53-1.38.69-.54.16-1.13.24-1.78.24z" />
+                <path fill="#FF9900"
+                  d="M21.43 18.67C18.84 20.58 15.08 21.6 11.84 21.6c-4.54 0-8.63-1.68-11.72-4.48-.24-.22-.03-.52.27-.35 3.34 1.94 7.47 3.11 11.73 3.11 2.88 0 6.04-.6 8.95-1.83.44-.19.81.29.36.62z" />
+                <path fill="#FF9900"
+                  d="M22.51 17.44c-.33-.42-2.19-.2-3.03-.1-.25.03-.29-.19-.06-.35 1.48-1.04 3.91-.74 4.19-.39.28.35-.08 2.78-1.46 3.94-.21.18-.42.08-.32-.15.31-.78 1.01-2.52.68-2.95z" />
+              </svg>
+              <span>AWS</span>
+            </div>
+            <!-- IBM -->
+            <div
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] text-xs font-semibold text-[#1D1D1F] dark:text-white">
+              <svg class="w-7 h-4 flex-shrink-0" viewBox="0 0 1075 401" aria-hidden="true">
+                <path fill="#1F70C1"
+                  d="M0 0h129.1v53.3H0V0zm289.2 0H433v53.3H289.2V0zm51.7 88.6h92.1v44.2h-92.1V88.6zm-341 39.5h129.1v44.2H0V128.1zm289.2 0H415v44.2H289.2V128.1zm51.7 88.5h92.1v44.3h-92.1v-44.3zm-341 39.6h129.1v44.2H0v-44.2zm289.2 0H428v44.2H289.2v-44.2zm51.7 88.5h92.1V389h-92.1v-44.3zM0 344.7h129.1V389H0v-44.3zm522.6-344.7h101.4v44.2H522.6V0zm249.2 0h101.4v44.2H771.8V0zm-152 88.6h90.8v44.2h-90.8V88.6zm249.2 0h90.8v44.2h-90.8V88.6zm-249.2 87h101.4v44.3H622.6v-44.3zm249.2 0h101.4v44.3H871.8v-44.3zm-152 88.5h90.8v44.3h-90.8v-44.3zm249.2 0h90.8v44.3h-90.8v-44.3zm-249.2 87.1h101.4V389H622.6v-44.3zm249.2 0h101.4V389H871.8v-44.3zM474.3 0h40.9V389h-40.9V0zm256.7 0h40.8V389h-40.8V0zm256.6 0h43.4V389h-43.4V0z" />
+              </svg>
+              <span>IBM</span>
+            </div>
+            <!-- Coursera -->
+            <div
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] text-xs font-semibold text-[#1D1D1F] dark:text-white">
+              <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#0056D2"
+                  d="M11.37 0C5.09 0 0 5.37 0 12s5.09 12 11.37 12c3.52 0 6.67-1.69 8.75-4.35l-4.21-3.3c-1.1 1.4-2.73 2.27-4.54 2.27-3.33 0-6.03-2.96-6.03-6.62s2.7-6.62 6.03-6.62c1.81 0 3.44.87 4.54 2.27l4.21-3.3C18.04 1.69 14.89 0 11.37 0z" />
+              </svg>
+              <span>Coursera</span>
+            </div>
+            <!-- Dicoding -->
+            <div
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] text-xs font-semibold text-[#1D1D1F] dark:text-white">
+              <span class="w-4 h-4 rounded-sm bg-white p-0.5 flex items-center justify-center overflow-hidden flex-shrink-0">
+                <img src="https://raw.githubusercontent.com/dicodingacademy/a123-webdasar-labs/099-shared-files/shared-media/g-dicoding-logo.png" alt="Logo Dicoding" class="w-full h-full object-contain" onerror="this.style.display='none'" />
+              </span>
+              <span>Dicoding</span>
+            </div>
+          </div>
+
+          <!-- Infinite Rightward Auto-Scrolling Certificate Gallery -->
+          <div class="relative z-10 pt-2">
+            <div class="cert-marquee-viewport py-2">
+              <div id="cert-marquee-track" class="cert-marquee-track"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- READ MORE STORY MODAL -->
+  <div id="story-modal" onclick="if(event.target===this) closeStoryModal()"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 modal-backdrop bg-black/60 dark:bg-black/80 backdrop-blur-xl">
+    <div
+      class="bg-white dark:bg-[#1C1C1E] rounded-[28px] sm:rounded-[32px] max-w-2xl w-full border border-black/[0.08] dark:border-white/[0.12] shadow-apple-floating overflow-hidden flex flex-col max-h-[85vh] modal-sheet-anim">
+      <div
+        class="px-6 py-4 border-b border-black/[0.06] dark:border-white/[0.08] flex items-center justify-between gap-4">
+        <span id="sm-tag"
+          class="px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-[#0071E3]/10 text-[#0071E3] dark:text-[#2997FF]">STORY</span>
+        <button onclick="closeStoryModal()"
+          class="w-8 h-8 rounded-full text-[#86868B] hover:text-[#1D1D1F] dark:hover:text-white bg-black/[0.04] dark:bg-white/[0.08] flex items-center justify-center">✕</button>
+      </div>
+      <div class="p-6 sm:p-8 overflow-y-auto space-y-4">
+        <h2 id="sm-title" class="text-xl sm:text-2xl font-bold text-[#1D1D1F] dark:text-white tracking-tight"></h2>
+        <div id="sm-body" class="text-sm sm:text-[15px] text-[#515154] dark:text-[#D1D1D6] leading-relaxed space-y-3">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Look Photo Modal -->
+  <div id="quicklook-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 modal-backdrop bg-black/75 backdrop-blur-2xl">
+    <div
+      class="bg-[#FBFBFD] dark:bg-[#1E1E20] rounded-[24px] sm:rounded-[32px] max-w-4xl w-full border border-black/[0.08] dark:border-white/[0.12] shadow-apple-floating overflow-hidden flex flex-col h-[82vh] modal-sheet-anim">
+      <div
+        class="px-5 py-3.5 border-b border-black/[0.06] dark:border-white/[0.08] bg-white/70 dark:bg-[#252528]/70 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="flex items-center gap-1.5 flex-shrink-0"><span onclick="closeQuickLook()"
+              class="w-3 h-3 rounded-full bg-[#FF5F56] cursor-pointer"></span><span
+              class="w-3 h-3 rounded-full bg-[#FFBD2E]"></span><span class="w-3 h-3 rounded-full bg-[#27C93F]"></span>
+          </div>
+          <h2 id="modal-title" class="text-xs sm:text-sm font-semibold text-[#1D1D1F] dark:text-white truncate">
+            Dokumentasi</h2>
+          <span id="modal-subtitle" class="hidden"></span>
+        </div>
+        <div id="modal-tabs-wrap" class="hidden flex items-center gap-1.5 flex-wrap"></div>
+        <button onclick="closeQuickLook()"
+          class="w-7 h-7 rounded-full text-[#86868B] hover:text-[#1D1D1F] dark:hover:text-white bg-black/[0.04] dark:bg-white/[0.08] flex items-center justify-center flex-shrink-0">✕</button>
+      </div>
+      <div class="relative flex-grow flex flex-col overflow-hidden">
+        <div id="modal-viewer-wrap" class="flex-grow bg-[#0F0F11] overflow-hidden"></div>
+        <button id="ql-prev-btn" type="button" onclick="stepQuickLook(-1)" aria-label="Sebelumnya"
+          class="hidden absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 backdrop-blur-xl text-white border border-white/20 flex items-center justify-center text-xl shadow-lg transition-all active:scale-95">&lsaquo;</button>
+        <button id="ql-next-btn" type="button" onclick="stepQuickLook(1)" aria-label="Berikutnya"
+          class="hidden absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 backdrop-blur-xl text-white border border-white/20 flex items-center justify-center text-xl shadow-lg transition-all active:scale-95">&rsaquo;</button>
+      </div>
+      <span id="modal-id-info" class="hidden"></span>
+    </div>
+  </div>
+
+  <button id="back-to-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); playAppleSound('click');"
+    class="opacity-0 pointer-events-none fixed bottom-6 right-6 z-40 p-3 rounded-full bg-white dark:bg-[#1C1C1E] text-[#1D1D1F] dark:text-white shadow-apple-floating border border-black/[0.08] dark:border-white/[0.1] hover:scale-105 transition-all"
+    title="Kembali ke atas">
+    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <footer
+    class="bg-white dark:bg-[#1C1C1E] border-t border-black/[0.06] dark:border-white/[0.08] mt-20 py-10 transition-colors min-h-[116px] flex items-center">
+    <div
+      class="w-full max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-2.5">
+        <div
+          class="w-7 h-7 rounded-[10px] bg-[#1D1D1F] dark:bg-white text-white dark:text-[#1D1D1F] flex items-center justify-center font-bold text-xs">
+          MA</div>
+        <span class="text-sm font-semibold tracking-tight text-[#1D1D1F] dark:text-white">Michael Angello Qadosy
+          Riyadi</span>
+      </div>
+      <div class="text-xs text-[#6E6E73] dark:text-[#8E8E93]">Telkom University Kampus Surabaya • Researcher &amp; AI
+        Engineer</div>
+    </div>
+  </footer>
+
+  <script src="js/portfolio-core.js"></script>
+  <script src="js/projek-data.js"></script>
+  <script>
+    const STORY_DETAILS = {
+      publikasi: {
+        tag: '01 • RISET TERAPAN & PUBLIKASI GLOBAL',
+        title: 'Dari Ruang Laboratorium Menuju 21 Publikasi Ilmiah Global',
+        body: `
+          <p>Perjalanan riset saya di Telkom University Kampus Surabaya berawal dari sebuah pertanyaan mendasar di meja laboratorium: bagaimana teknologi kecerdasan buatan dapat beroperasi secara presisi di dunia nyata tanpa mengorbankan privasi data penggunanya?</p>
+          <p>Melalui eksperimen mendalam, perumusan hipotesis, validasi empiris, hingga proses tinjauan sejawat (<em>peer-reviewed</em>) bersama peneliti lintas institusi, lahirlah <strong>21 artikel ilmiah</strong> yang terbit di jurnal bereputasi <strong>Scopus (Q1–Q4)</strong>, prosiding internasional <strong>IEEE Xplore</strong>, serta jurnal nasional terakreditasi <strong>Sinta</strong>.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <div class="p-3.5 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06]">
+              <div class="text-xs font-bold text-[#1D1D1F] dark:text-white">Federated Learning &amp; Privasi</div>
+              <p class="text-xs mt-1">Pelatihan model kolaboratif terdistribusi dengan mekanisme pertahanan terhadap serangan <em>data poisoning</em> tanpa memindahkan data mentah.</p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06]">
+              <div class="text-xs font-bold text-[#1D1D1F] dark:text-white">Deep Learning &amp; Bio-Inspired</div>
+              <p class="text-xs mt-1">Eksplorasi arsitektur CNN hibrida dan <em>Reservoir Computing</em> untuk deteksi <em>deepfake</em> waktu nyata dan komputasi berlatensi rendah.</p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06]">
+              <div class="text-xs font-bold text-[#1D1D1F] dark:text-white">Industrial IoT &amp; Analitik</div>
+              <p class="text-xs mt-1">Integrasi sensor cerdas untuk pemantauan beban kerja, keselamatan operasional industri, dan otomasi pertanian presisi.</p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06]">
+              <div class="text-xs font-bold text-[#1D1D1F] dark:text-white">Blockchain &amp; Tata Kelola</div>
+              <p class="text-xs mt-1">Riset jaminan integritas catatan digital, transparansi layanan publik, serta keamanan pertukaran informasi.</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+            <div onclick="openPhoto('assets-2-landing-page/Publikasi/Dokumentasi 1.jpg', 'Dokumentasi Publikasi')" class="cursor-pointer rounded-2xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40 transition-all"><div class="aspect-[16/10]"><img src="assets-2-landing-page/Publikasi/Dokumentasi 1.jpg" class="w-full h-full object-cover" /></div></div>
+            <div onclick="openDoc('assets-2-landing-page/Publikasi/Sertifikat 1.pdf', 'Sertifikat Publikasi 1', 'pdf')" class="cursor-pointer rounded-2xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40 transition-all"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets-2-landing-page/Publikasi/Sertifikat 1.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets-2-landing-page/Publikasi/Sertifikat 2.pdf', 'Sertifikat Publikasi 2', 'pdf')" class="cursor-pointer rounded-2xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40 transition-all"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets-2-landing-page/Publikasi/Sertifikat 2.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+          </div>
+          <div class="pt-1"><a href="publikasi.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] text-white hover:bg-[#0077ED]">Jelajahi 21 Publikasi Lengkap &rarr;</a></div>`
+      },
+      lidm: {
+        tag: '02 • BELMAWA KEMDIKBUDRISTEK',
+        title: 'Membawa Inovasi Pendidikan ke Panggung Nasional LIDM 2025',
+        body: `
+          <p>Riset yang baik seharusnya tidak berhenti di atas kertas. Pada ajang bergengsi <strong>Lomba Inovasi Digital Mahasiswa (LIDM) 2025</strong> yang diselenggarakan oleh Belmawa Kemdikbudristek, saya bersama tim mengangkat persoalan nyata di ruang belajar: kesenjangan pendampingan personal bagi mahasiswa dan pelajar saat mempelajari konsep teknis.</p>
+          <p>Kami merancang arsitektur kecerdasan buatan yang tidak hanya memberikan jawaban instan, melainkan membimbing proses berpikir secara adaptif dan inklusif pada Divisi <strong>Inovasi Teknologi Digital Pendidikan</strong>.</p>
+          <div class="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] space-y-1.5">
+            <div class="text-xs font-bold text-[#1D1D1F] dark:text-white">Perjalanan Seleksi hingga Podium Nasional</div>
+            <p class="text-xs">Lolos dari ratusan proposal perguruan tinggi se-Indonesia pada tahap penyisihan wilayah, menuntaskan pengembangan prototipe fungsional, hingga mempresentasikan dan mendemonstrasikan sistem secara langsung di hadapan dewan juri nasional hingga berhasil menyabet <strong>Juara 2 Nasional</strong>.</p>
+          </div>
+          <div class="grid grid-cols-3 gap-3 pt-2">
+            <div onclick="openPhoto('assets-2-landing-page/LIDM (Lomba Inovasi Digital Mahasiswa)/Dokumentasi 1.png', 'Belmawa LIDM 2025')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[16/10]"><img src="assets-2-landing-page/LIDM (Lomba Inovasi Digital Mahasiswa)/Dokumentasi 1.png" class="w-full h-full object-cover" /></div></div>
+            <div onclick="openPhoto('assets-2-landing-page/LIDM (Lomba Inovasi Digital Mahasiswa)/Dokumentasi 2.jpg', 'Belmawa LIDM 2025')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[16/10]"><img src="assets-2-landing-page/LIDM (Lomba Inovasi Digital Mahasiswa)/Dokumentasi 2.jpg" class="w-full h-full object-cover" /></div></div>
+            <div onclick="openPhoto('assets-2-landing-page/LIDM (Lomba Inovasi Digital Mahasiswa)/Dokumentasi 3.JPG', 'Belmawa LIDM 2025')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[16/10]"><img src="assets-2-landing-page/LIDM (Lomba Inovasi Digital Mahasiswa)/Dokumentasi 3.JPG" class="w-full h-full object-cover" /></div></div>
+          </div>`
+      },
+      lomba: {
+        tag: '03 • PRESTASI KOMPETISI',
+        title: '21 Penghargaan dari Panggung Nasional hingga Internasional',
+        body: `
+          <p>Pengalaman di LIDM menjadi titik tolak untuk terus menguji ketajaman solusi teknologi kami di berbagai arena kompetisi lintas batas. Setiap hackathon, kompetisi data, dan lomba inovasi karya tulis ilmiah menuntut eksekusi prototipe cepat di bawah tekanan waktu serta standar evaluasi juri industri dan akademisi global.</p>
+          <div class="space-y-3 pt-1">
+            <div class="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] space-y-2">
+              <div class="text-xs font-bold text-[#0071E3] dark:text-[#2997FF]">5 Prestasi Tingkat Internasional</div>
+              <p class="text-xs">Juara 1 INVIIC 2026 • Juara 1 ML Empowerment Build Challenge 2.0 • Juara 2 NEXORA Global Hackathon 2026 • Juara 2 ICoICT Track Challenge 2026 • Juara 3 IRIC Malaysia 2026.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] space-y-2">
+              <div class="text-xs font-bold text-[#1D1D1F] dark:text-white">16 Prestasi Tingkat Nasional (Sorotan)</div>
+              <p class="text-xs">Juara 2 Nasional Belmawa LIDM 2025 • Top 5 Nasional Samsung Innovation Campus Batch 5 • Juara 1 Dolanan Data Batch 5 • Juara 1 EXPLO-IT Pekan Ilmiah Mahasiswa • Juara 1 National Essay Competition (NEC) 2026 • Juara 2 CODE CHALLENGE 2025, serta 10 penghargaan nasional lainnya.</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-3 pt-2">
+            <div onclick="openPhoto('assets-2-landing-page/Lomba/Dokumentasi 1.png', 'Kompetisi Inovasi')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[16/10]"><img src="assets-2-landing-page/Lomba/Dokumentasi 1.png" class="w-full h-full object-cover" /></div></div>
+            <div onclick="openPhoto('assets-2-landing-page/Lomba/Dokumentasi 2.jpg', 'Kompetisi Inovasi')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[16/10]"><img src="assets-2-landing-page/Lomba/Dokumentasi 2.jpg" class="w-full h-full object-cover" /></div></div>
+            <div onclick="openPhoto('assets-2-landing-page/Lomba/Dokumentasi 3.jpeg', 'Kompetisi Inovasi')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[16/10]"><img src="assets-2-landing-page/Lomba/Dokumentasi 3.jpeg" class="w-full h-full object-cover" /></div></div>
+          </div>
+          <div class="pt-1"><a href="kompetisi.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] text-white hover:bg-[#0077ED]">Lihat Seluruh 21 Sertifikat &amp; Piala &rarr;</a></div>`
+      },
+      asprak: {
+        tag: '04 • MENGAJAR & MEMBIMBING',
+        title: 'Berbagi Ilmu sebagai Asisten Praktikum & Laboratorium',
+        body: `
+          <p>Saya percaya bahwa pemahaman teknis yang matang baru benar-benar teruji ketika mampu dijelaskan secara sederhana kepada orang lain. Di sela kesibukan riset dan perlombaan, saya dipercaya menjadi Asisten Laboratorium dan Asisten Praktikum di Telkom University Kampus Surabaya sepanjang tahun akademik <strong>2024/2025 hingga 2025/2026</strong>.</p>
+          <p>Peran saya mencakup pendampingan sesi <em>live-coding</em>, membantu mahasiswa memecahkan kendala logika dan <em>debugging</em> secara langsung di laboratorium, hingga mengevaluasi tugas serta kelancaran modul praktikum di <strong>6 kelas resmi</strong>:</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>1. Core Programming</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Asisten Lab • Ganjil 2025/2026</div></div>
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>2. Core Programming</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Asisten Lab • Genap 2025/2026</div></div>
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>3. Struktur Data (Sains Data)</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Asisten Praktikum • Ganjil 2025/2026</div></div>
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>4. Struktur Data (Teknologi Informasi)</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Asisten Praktikum • Ganjil 2025/2026</div></div>
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>5. Jaringan Komputer</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Asisten Lab • Genap 2024/2025</div></div>
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>6. Algoritma &amp; Pemrograman (TI)</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Asisten Praktikum • Genap 2024/2025</div></div>
+          </div>
+          <div class="grid grid-cols-3 gap-2.5 pt-2">
+            <div onclick="openPhoto('assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Dokumentasi 1.jpeg', 'Asisten Praktikum')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[4/3]"><img src="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Dokumentasi 1.jpeg" class="w-full h-full object-cover" /></div></div>
+            <div onclick="openPhoto('assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Dokumentasi 2.jpeg', 'Asisten Praktikum')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[4/3]"><img src="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Dokumentasi 2.jpeg" class="w-full h-full object-cover" /></div></div>
+            <div onclick="openPhoto('assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Dokumentasi 3.jpeg', 'Asisten Praktikum')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[4/3]"><img src="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Dokumentasi 3.jpeg" class="w-full h-full object-cover" /></div></div>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 pt-1">
+            <div onclick="openDoc('assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Ganjil - Asisten Laboratorium Core Programming 2025-2026.pdf', 'Core Programming (Ganjil 25/26)', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Ganjil - Asisten Laboratorium Core Programming 2025-2026.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Genap - Asisten Laboratorium Core Programming 2025-2026.pdf', 'Core Programming (Genap 25/26)', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Genap - Asisten Laboratorium Core Programming 2025-2026.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Ganjil - Asisten Praktikum Struktur Data (Sains Data) 2025-2026.pdf', 'Struktur Data (Sains Data)', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Ganjil - Asisten Praktikum Struktur Data (Sains Data) 2025-2026.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Ganjil - Asisten Praktikum Struktur Data (Teknologi Informasi) 2025-2026.pdf', 'Struktur Data (TI)', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Ganjil - Asisten Praktikum Struktur Data (Teknologi Informasi) 2025-2026.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Genap - Asisten Laboratorium Jaringan Komputer 2024-2025.pdf', 'Jaringan Komputer (24/25)', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Genap - Asisten Laboratorium Jaringan Komputer 2024-2025.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Genap - Asisten Praktikum Algoritma dan Pemrograman (Teknologi Informasi) 2024-2025.pdf', 'Algoritma & Pemrograman (24/25)', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets-2-landing-page/Asisten Praktikum atau Asisten Laboratorium/Semester Genap - Asisten Praktikum Algoritma dan Pemrograman (Teknologi Informasi) 2024-2025.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+          </div>`
+      },
+      abdimas: {
+        tag: '05 • PENGABDIAN MASYARAKAT',
+        title: '3 Program Pengabdian Masyarakat Berdampak Nyata',
+        body: `
+          <p>Teknologi menemukan makna tertingginya ketika hadir langsung di tengah masyarakat untuk memecahkan problem keseharian. Bersama tim dosen dan mahasiswa Telkom University Kampus Surabaya, saya turun langsung ke lapangan dalam <strong>3 program pengabdian masyarakat</strong> di sekolah inklusi hingga pedesaan — seluruhnya telah diserahterimakan, dipakai mitra, serta diliput oleh media massa:</p>
+          <div class="space-y-4 pt-1">
+            <div class="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] space-y-2.5">
+              <strong>1. SLB Bina Mandiri Surabaya — Aplikasi Media Pembelajaran Inklusif</strong>
+              <p class="text-xs leading-relaxed">Guru di sekolah luar biasa membutuhkan media ajar interaktif yang ramah bagi siswa dengan hambatan intelektual dan kesulitan belajar. Bersama tim, kami merancang aplikasi pembelajaran literasi dan kemandirian (<strong>AKSARA Learning</strong>) yang memadukan interaksi visual adaptif, latihan bertahap, serta antarmuka sederhana sehingga guru dan orang tua dapat mendampingi siswa belajar secara lebih menyenangkan.</p>
+              <div class="grid grid-cols-3 gap-2">
+                <div onclick="openPhoto('assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 1 - PENGEMBANGAN APLIKASI MEDIA PEMBELAJARAN UNTUK ANAK KESULITAN BELAJAR PADA SLB BINA MANDIRI SURABAYA/Dokumentasi 1.jpg', 'SLB Bina Mandiri')" class="cursor-pointer rounded-xl overflow-hidden aspect-[16/10]"><img src="assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 1 - PENGEMBANGAN APLIKASI MEDIA PEMBELAJARAN UNTUK ANAK KESULITAN BELAJAR PADA SLB BINA MANDIRI SURABAYA/Dokumentasi 1.jpg" class="w-full h-full object-cover" /></div>
+                <div onclick="openPhoto('assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 1 - PENGEMBANGAN APLIKASI MEDIA PEMBELAJARAN UNTUK ANAK KESULITAN BELAJAR PADA SLB BINA MANDIRI SURABAYA/Dokumentasi 2.jpg', 'SLB Bina Mandiri')" class="cursor-pointer rounded-xl overflow-hidden aspect-[16/10]"><img src="assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 1 - PENGEMBANGAN APLIKASI MEDIA PEMBELAJARAN UNTUK ANAK KESULITAN BELAJAR PADA SLB BINA MANDIRI SURABAYA/Dokumentasi 2.jpg" class="w-full h-full object-cover" /></div>
+                <div onclick="openDoc('assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 1 - PENGEMBANGAN APLIKASI MEDIA PEMBELAJARAN UNTUK ANAK KESULITAN BELAJAR PADA SLB BINA MANDIRI SURABAYA/Sertifikat.PDF', 'Sertifikat SLB Bina Mandiri', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-white dark:bg-[#141416] aspect-[16/10]"><canvas data-pdf-url="assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 1 - PENGEMBANGAN APLIKASI MEDIA PEMBELAJARAN UNTUK ANAK KESULITAN BELAJAR PADA SLB BINA MANDIRI SURABAYA/Sertifikat.PDF" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div>
+              </div>
+              <div><a href="https://kilasjatim.com/2025/12/23/telkom-university-kampus-surabaya-perkuat-literasi-dan-kemandirian-siswa-berkebutuhan-khusus/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-semibold bg-[#0071E3] text-white hover:bg-[#0077ED]">Baca Artikel Berita (KilasJatim) &nearr;</a></div>
+            </div>
+            <div class="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] space-y-2.5">
+              <strong>2. Desa Grabagan, Tulangan, Sidoarjo — Sistem Surat &amp; Tata Ruang Digital (SIREGA)</strong>
+              <p class="text-xs leading-relaxed">Sebelumnya, pengajuan surat administrasi dan pengelolaan data warga RT/RW di Balai Desa Grabagan masih mengandalkan pencatatan manual sehingga memakan waktu antrean. Kami membangun aplikasi <strong>SIREGA</strong> beserta pendampingan langsung bagi perangkat desa agar pengajuan surat keterangan, riwayat dokumen, serta struktur data tata ruang desa tercatat terstruktur, cepat, dan transparan.</p>
+              <div class="grid grid-cols-3 gap-2">
+                <div onclick="openPhoto('assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 2 - PENGABDIAN MASYARAKAT PEMBUATAN APLIKASI SURAT MENYURAT DIGITAL DESA GRABAGAN, TULANGAN, SIDOARJO/Dokumentasi 1.jpg', 'Desa Grabagan')" class="cursor-pointer rounded-xl overflow-hidden aspect-[16/10]"><img src="assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 2 - PENGABDIAN MASYARAKAT PEMBUATAN APLIKASI SURAT MENYURAT DIGITAL DESA GRABAGAN, TULANGAN, SIDOARJO/Dokumentasi 1.jpg" class="w-full h-full object-cover" /></div>
+                <div onclick="openDoc('assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 2 - PENGABDIAN MASYARAKAT PEMBUATAN APLIKASI SURAT MENYURAT DIGITAL DESA GRABAGAN, TULANGAN, SIDOARJO/Sertifikat.png', 'Sertifikat Desa Grabagan', 'png')" class="cursor-pointer rounded-xl overflow-hidden bg-white dark:bg-[#141416] aspect-[16/10]"><img src="assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 2 - PENGABDIAN MASYARAKAT PEMBUATAN APLIKASI SURAT MENYURAT DIGITAL DESA GRABAGAN, TULANGAN, SIDOARJO/Sertifikat.png" class="w-full h-full object-cover" /></div>
+                <div onclick="openDoc('assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 2 - PENGABDIAN MASYARAKAT PEMBUATAN APLIKASI SURAT MENYURAT DIGITAL DESA GRABAGAN, TULANGAN, SIDOARJO/Halaman Berita Koran.pdf', 'Berita Koran Desa Grabagan', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-white dark:bg-[#141416] aspect-[16/10]"><canvas data-pdf-url="assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 2 - PENGABDIAN MASYARAKAT PEMBUATAN APLIKASI SURAT MENYURAT DIGITAL DESA GRABAGAN, TULANGAN, SIDOARJO/Halaman Berita Koran.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div>
+              </div>
+              <div class="flex flex-wrap gap-2"><a href="https://duta.co/telkom-university-surabaya-kembangkan-aplikasi-sirega-solusi-digital-administrasi-desa-grabagan" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-semibold bg-[#0071E3] text-white hover:bg-[#0077ED]">Berita Duta.co &nearr;</a><a href="http://harianbhirawa.co.id/telkom-university-surabaya-kembangkan-aplikasi-sirega/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-semibold bg-black/[0.08] dark:bg-white/[0.12] text-[#1D1D1F] dark:text-white">Berita Harian Bhirawa &nearr;</a></div>
+            </div>
+            <div class="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] space-y-2.5">
+              <strong>3. Desa Sarirogo, Sidoarjo — Sistem Irigasi Tetes Cerdas Berbasis IoT &amp; AI</strong>
+              <p class="text-xs leading-relaxed">Para pembudidaya tanaman di Desa Sarirogo kerap menghadapi pemborosan air sekaligus risiko kekeringan karena penyiraman terjadwal secara manual tanpa membaca kelembapan aktual tanah. Kami melakukan transfer teknologi sistem irigasi tetes otomatis berbasis sensor IoT dan analitik cerdas yang mengontrol suplai air secara presisi sesuai kebutuhan tanaman.</p>
+              <div onclick="openDoc('assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 3 - SISTEM IRIGASI TETES OTOMATIS BERBASIS IOT UNTUK TANAMAN BUDIDAYA DESA SARIROGO/Sertifikat.pdf', 'Sertifikat Desa Sarirogo', 'pdf')" class="cursor-pointer max-w-[220px] rounded-xl overflow-hidden bg-white dark:bg-[#141416] ring-1 ring-black/[0.06]"><div class="aspect-[16/10]"><canvas data-pdf-url="assets-2-landing-page/Pengabdian Masyarakat/Pengabdian Masyarakat 3 - SISTEM IRIGASI TETES OTOMATIS BERBASIS IOT UNTUK TANAMAN BUDIDAYA DESA SARIROGO/Sertifikat.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+              <div><a href="https://timelines.id/2025/06/30/perkenalkan-pertanian-cerdas-berbasis-ai-iot-telkom-university-surabaya-transfer-teknologi-di-desa-sari-rogo/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-semibold bg-[#0071E3] text-white hover:bg-[#0077ED]">Baca Artikel Berita (Timelines.id) &nearr;</a></div>
+            </div>
+          </div>`
+      },
+      aivolution: {
+        tag: '06 • PROGRAM AKSELERASI AI',
+        title: 'Mengakselerasi Inovasi AI Bersama AI Volution',
+        body: `
+          <p>Melalui program akselerasi dan kolaborasi kecerdasan buatan <strong>AI Volution</strong>, saya terlibat dalam rangkaian pengembangan model terapan secara intensif bersama mentor dan sesama insinyur AI.</p>
+          <p>Selama program berlangsung, kami mendalami siklus rekayasa solusi AI dari perumusan kasus bisnis industri, kurasi dataset, eksperimen dan evaluasi performa model, hingga sesi presentasi prototipe akhir di hadapan panel praktisi teknologi.</p>
+          <div class="grid grid-cols-3 gap-3 pt-2">
+            <div onclick="openPhoto('assets-2-landing-page/AI Volution/Dokumentasi 1.JPEG', 'AI Volution')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[16/10]"><img src="assets-2-landing-page/AI Volution/Dokumentasi 1.JPEG" class="w-full h-full object-cover" /></div></div>
+            <div onclick="openPhoto('assets-2-landing-page/AI Volution/Dokumentasi 2.JPG', 'AI Volution')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[16/10]"><img src="assets-2-landing-page/AI Volution/Dokumentasi 2.JPG" class="w-full h-full object-cover" /></div></div>
+            <div onclick="openDoc('assets-2-landing-page/AI Volution/Sertifikat.pdf', 'Sertifikat AI Volution', 'pdf')" class="cursor-pointer rounded-2xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40 transition-all"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets-2-landing-page/AI Volution/Sertifikat.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+          </div>`
+      },
+      sic: {
+        tag: '07 • SAMSUNG INNOVATION CAMPUS',
+        title: 'Menembus Top 5 Nasional Samsung Innovation Campus Batch 5',
+        body: `
+          <p>Perjalanan di <strong>Samsung Innovation Campus (SIC) Batch 5</strong> menjadi salah satu arena paling menantang selama studi. Dimulai dari ratusan tim pelajar dan mahasiswa di seluruh Indonesia, program ini menguji kemampuan tim melewati tiga fase bertingkat secara kompetitif.</p>
+          <div class="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06] space-y-2">
+            <div class="text-xs font-bold text-[#1D1D1F] dark:text-white">Dari Stage 1 hingga Panggung Final Top 5 Nasional</div>
+            <p class="text-xs leading-relaxed">Kami menuntaskan pelatihan intensif logika pemrograman Python, pengenalan perangkat keras <strong>Internet of Things (IoT)</strong>, serta penyusunan model <strong>Artificial Intelligence</strong>. Pada tahap final, tim kami berhasil mengintegrasikan pembacaan sensor perangkat IoT secara waktu nyata dengan model AI analitik hingga terpilih masuk dalam jajaran <strong>Top 5 Nasional Samsung Innovation Campus Batch 5</strong>.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-3 pt-2">
+            <div onclick="openPhoto('assets-2-landing-page/Samsung Innovation Campus Batch 5/Dokumentasi 1.JPEG', 'Samsung Innovation Campus Batch 5')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[16/10]"><img src="assets-2-landing-page/Samsung Innovation Campus Batch 5/Dokumentasi 1.JPEG" class="w-full h-full object-cover" /></div></div>
+            <div onclick="openPhoto('assets-2-landing-page/Samsung Innovation Campus Batch 5/Dokumentasi 2.png', 'Samsung Innovation Campus Batch 5')" class="cursor-pointer rounded-2xl overflow-hidden"><div class="aspect-[16/10]"><img src="assets-2-landing-page/Samsung Innovation Campus Batch 5/Dokumentasi 2.png" class="w-full h-full object-cover" /></div></div>
+          </div>`
+      },
+      sertifikasi: {
+        tag: '09 • LISENSI & SERTIFIKASI GLOBAL',
+        title: 'Validasi Standar Industri melalui 6 Sertifikasi Internasional',
+        body: `
+          <p>Untuk memastikan setiap kemampuan teknis memenuhi standar industri global, saya mengikuti ujian sertifikasi resmi terawasi (<em>proctored exam</em>) dan meraih <strong>6 sertifikasi internasional</strong> di bidang AI, Data Science, Cloud Engineering, dan Cybersecurity, yang diperkuat oleh <strong>249 kredensial pelatihan</strong>.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>Oracle Cloud Data Science Professional</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Kode Ujian 1Z0-1110-25 • MLOps &amp; OCI</div></div>
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>Oracle Cloud AI Foundations Associate</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Kode Ujian 1Z0-1122-25 • Generative AI</div></div>
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>Microsoft Azure AI Fundamentals</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Kode Ujian AI-900 • Computer Vision &amp; NLP</div></div>
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>Fortinet Certified Fundamentals</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Cybersecurity Architecture &amp; Threat Landscape</div></div>
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>Alibaba Cloud Certified Developer</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Cloud-Native Application &amp; Services</div></div>
+            <div class="p-3 rounded-xl bg-[#F5F5F7] dark:bg-[#2C2C2E]"><strong>Alibaba Cloud DataWorks Specialist</strong><div class="text-[#6E6E73] dark:text-[#8E8E93]">Big Data Pipeline &amp; Warehousing</div></div>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+            <div onclick="openDoc('assets/Sertifikasi/Oracle/1Z0-1110-25 - Oracle Cloud Infrastructure 2025 Data Science Professional/1Z0-1110-25 - Oracle Cloud Infrastructure 2025 Data Science Professional.pdf', 'Oracle Cloud Data Science Professional', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets/Sertifikasi/Oracle/1Z0-1110-25 - Oracle Cloud Infrastructure 2025 Data Science Professional/1Z0-1110-25 - Oracle Cloud Infrastructure 2025 Data Science Professional.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets/Sertifikasi/Oracle/1Z0-1122-25 - Oracle Cloud Infrastructure 2025 AI Foundations Associate/1Z0-1122-25 - Oracle Cloud Infrastructure 2025 AI Foundations Associate.pdf', 'Oracle Cloud AI Foundations', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets/Sertifikasi/Oracle/1Z0-1122-25 - Oracle Cloud Infrastructure 2025 AI Foundations Associate/1Z0-1122-25 - Oracle Cloud Infrastructure 2025 AI Foundations Associate.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets/Sertifikasi/Microsoft/AI-900 Microsoft Azure AI Fundamentals.pdf', 'Microsoft Azure AI-900', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets/Sertifikasi/Microsoft/AI-900 Microsoft Azure AI Fundamentals.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets/Sertifikasi/Fortinet/Fortinet Certified Fundamentals in Cybersecurity.pdf', 'Fortinet Cybersecurity', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets/Sertifikasi/Fortinet/Fortinet Certified Fundamentals in Cybersecurity.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets/Sertifikasi/Alibaba/Alibaba Cloud (International Certification) - Certified Developer.pdf', 'Alibaba Cloud Certified Developer', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets/Sertifikasi/Alibaba/Alibaba Cloud (International Certification) - Certified Developer.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+            <div onclick="openDoc('assets/Sertifikasi/Alibaba/Alibaba Cloud (International Certification) - DataWorks-Basic Knowledge.pdf', 'Alibaba Cloud DataWorks', 'pdf')" class="cursor-pointer rounded-xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40"><div class="aspect-[16/10] bg-white dark:bg-[#141416]"><canvas data-pdf-url="assets/Sertifikasi/Alibaba/Alibaba Cloud (International Certification) - DataWorks-Basic Knowledge.pdf" class="w-full h-full object-cover opacity-0 transition-opacity duration-500"></canvas></div></div>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <a href="sertifikasi.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] text-white hover:bg-[#0077ED]">Lihat Halaman Sertifikasi &rarr;</a>
+            <a href="pelatihan.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-black/[0.06] dark:bg-white/[0.1] text-[#1D1D1F] dark:text-white">Lihat 249 Pelatihan &rarr;</a>
+          </div>`
+      }
+    };
+
+    function openStoryModal(key) {
+      playAppleSound('click');
+      const s = STORY_DETAILS[key];
+      if (!s) return;
+      document.getElementById('sm-tag').textContent = s.tag;
+      document.getElementById('sm-title').textContent = s.title;
+      document.getElementById('sm-body').innerHTML = s.body;
+      document.getElementById('story-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      if (typeof initPdfThumbnails === 'function') initPdfThumbnails();
+    }
+
+    function closeStoryModal() {
+      const m = document.getElementById('story-modal');
+      if (!m || m.classList.contains('hidden')) return;
+      playAppleSound('click');
+      m.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function openPhoto(path, title) {
+      openQuickLook({ title, subtitle: 'Dokumentasi', docs: [{ name: title, filePath: path, fileType: 'png' }], activeIndex: 0 });
+    }
+
+    function openDoc(path, title, fileType = 'pdf') {
+      openQuickLook({ title, subtitle: 'Dokumen Resmi', docs: [{ name: title, filePath: path, fileType }], activeIndex: 0 });
+    }
+
+    // ==================== 08. APPLE INTERACTIVE PRODUCT STUDIO ====================
+    const PROJEK_STUDIO_META = [
+      {
+        shortName: 'EgroDesk',
+        tag: 'COMPUTER VISION • DESKTOP ERGONOMI',
+        colorCls: 'bg-[#0071E3]/10 text-[#0071E3] dark:text-[#2997FF]',
+        teaser: 'Aplikasi desktop privat berbasis computer vision untuk memantau postur kerja dan mencegah cedera tulang belakang secara real-time.',
+        techFocus: 'Computer Vision Lokal • Analisis Sudut Kepala, Leher & Punggung • Pelacakan Skor Ergonomi Harian'
+      },
+      {
+        shortName: 'Industrial AI Vision',
+        tag: 'INDUSTRIAL AI • CCTV MONITORING',
+        colorCls: 'bg-cyan-500/10 text-cyan-700 dark:text-cyan-400',
+        teaser: 'Platform analitik CCTV industri berbasis AI untuk mencatat kehadiran dan aktivitas pekerja pabrik secara otomatis dan dapat diaudit.',
+        techFocus: 'Multi-Camera Vision Pipeline • Konfigurasi Zona Poligon • Rekap Log Kehadiran Terstruktur'
+      },
+      {
+        shortName: 'ThinkCode',
+        tag: 'SOCRATIC AI • PROCESS-BASED EDTECH',
+        colorCls: 'bg-indigo-500/10 text-indigo-700 dark:text-indigo-400',
+        teaser: 'Platform pembelajaran coding dengan AI mentor Socratik yang menilai proses berpikir mahasiswa, bukan sekadar kode akhir.',
+        techFocus: 'Socratic LLM Mentoring • Code Execution Sandbox • Telemetry Process-Based Assessment'
+      }
+    ];
+
+    let activeStudioProj = 0;
+    let activeStudioScreen = 0;
+    let isProjDropdownOpen = false;
+
+    function toggleProjDropdown(forceState) {
+      const menu = document.getElementById('proj-dropdown-menu');
+      const chev = document.getElementById('proj-dropdown-chevron');
+      const btn = document.getElementById('proj-dropdown-btn');
+      if (!menu || !btn) return;
+      isProjDropdownOpen = typeof forceState === 'boolean' ? forceState : !isProjDropdownOpen;
+      menu.classList.toggle('hidden', !isProjDropdownOpen);
+      if (chev) chev.style.transform = isProjDropdownOpen ? 'rotate(180deg)' : '';
+      btn.setAttribute('aria-expanded', isProjDropdownOpen ? 'true' : 'false');
+    }
+
+    function parseProjectParts(proj) {
+      const parts = (proj.description || '').split('\n\nFitur Utama:\n');
+      const summary = parts[0] || '';
+      const features = (parts[1] || '')
+        .split('\n')
+        .map(line => line.replace(/^•\s*/, '').trim())
+        .filter(Boolean);
+      return { summary, features };
+    }
+
+    function renderStudioStage() {
+      if (typeof PROJEK_DATA === 'undefined' || !PROJEK_DATA.length) return;
+      const proj = PROJEK_DATA[activeStudioProj];
+      const meta = PROJEK_STUDIO_META[activeStudioProj] || PROJEK_STUDIO_META[0];
+      const img = proj.images[activeStudioScreen] || proj.images[0];
+      const { features } = parseProjectParts(proj);
+
+      // Update dropdown trigger label & menu items
+      const ddLabel = document.getElementById('proj-dropdown-label');
+      if (ddLabel) ddLabel.textContent = `0${activeStudioProj + 1}. ${meta.shortName}`;
+      PROJEK_DATA.forEach((_, idx) => {
+        const opt = document.getElementById(`proj-opt-${idx}`);
+        if (!opt) return;
+        const check = opt.querySelector('.proj-opt-check');
+        const isAct = idx === activeStudioProj;
+        opt.className = isAct
+          ? 'w-full text-left px-3 py-2.5 rounded-xl flex items-center justify-between gap-2 text-xs font-semibold bg-[#0071E3]/10 text-[#0071E3] dark:text-[#2997FF] transition-all'
+          : 'w-full text-left px-3 py-2.5 rounded-xl flex items-center justify-between gap-2 text-xs font-medium text-[#1D1D1F] dark:text-white hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition-all';
+        if (check) check.classList.toggle('hidden', !isAct);
+      });
+
+      // Animate window screenshot swap
+      const imgEl = document.getElementById('proj-stage-img');
+      if (imgEl && img) {
+        imgEl.style.opacity = '0.35';
+        imgEl.style.transform = 'scale(0.985)';
+        setTimeout(() => {
+          imgEl.src = encodeURI(img.filePath);
+          imgEl.alt = `${proj.title} - Layar ${activeStudioScreen + 1}`;
+          imgEl.style.opacity = '1';
+          imgEl.style.transform = '';
+        }, 120);
+      }
+
+      const barEl = document.getElementById('proj-window-bar');
+      if (barEl) barEl.textContent = `${meta.shortName} • Layar ${activeStudioScreen + 1} dari ${proj.images.length}`;
+
+      // Render screen strip thumbnails
+      const stripEl = document.getElementById('proj-screen-strip');
+      if (stripEl) {
+        stripEl.innerHTML = proj.images.map((item, i) => {
+          const isAct = i === activeStudioScreen;
+          return `
+            <button onclick="selectStudioScreen(${i})" class="text-left group rounded-2xl overflow-hidden bg-[#F5F5F7] dark:bg-[#141416] p-1.5 border transition-all ${isAct ? 'border-[#0071E3] ring-2 ring-[#0071E3]/25 shadow-sm' : 'border-black/[0.05] dark:border-white/[0.08] opacity-75 hover:opacity-100'}">
+              <div class="aspect-[16/10] rounded-xl overflow-hidden">
+                <img src="${encodeURI(item.filePath)}" alt="Layar ${i + 1}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+              </div>
+              <div class="px-1.5 pt-1.5 pb-0.5 flex items-center justify-between text-[11px] font-medium ${isAct ? 'text-[#0071E3] dark:text-[#2997FF] font-semibold' : 'text-[#6E6E73] dark:text-[#8E8E93]'}">
+                <span>Layar ${i + 1}</span>
+                <span>${isAct ? 'Aktif' : 'Pratinjau'}</span>
+              </div>
+            </button>
+          `;
+        }).join('');
+      }
+
+      // Concise preview on main page (full architectural details reside in Baca Selengkapnya modal)
+      const tagEl = document.getElementById('proj-info-tag');
+      const cntEl = document.getElementById('proj-info-counter');
+      const titleEl = document.getElementById('proj-info-title');
+      const storyEl = document.getElementById('proj-info-story');
+      const featEl = document.getElementById('proj-info-features');
+
+      if (tagEl) {
+        tagEl.className = `px-3 py-1 rounded-full text-[11px] font-mono font-semibold ${meta.colorCls}`;
+        tagEl.textContent = meta.tag;
+      }
+      if (cntEl) cntEl.textContent = `0${activeStudioProj + 1} / 0${PROJEK_DATA.length}`;
+      if (titleEl) titleEl.textContent = proj.title;
+      if (storyEl) storyEl.textContent = meta.teaser;
+      if (featEl) {
+        featEl.innerHTML = features.map(f => {
+          const idxColon = f.indexOf(':');
+          const label = idxColon > 0 ? f.slice(0, idxColon) : f;
+          return `
+            <div class="px-3.5 py-2.5 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E]/70 border border-black/[0.04] dark:border-white/[0.06] flex items-center gap-2.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#0071E3] flex-shrink-0"></span>
+              <span class="text-xs font-semibold text-[#1D1D1F] dark:text-white">${label}</span>
+            </div>
+          `;
+        }).join('');
+      }
+    }
+
+    function selectStudioProject(idx) {
+      if (typeof PROJEK_DATA === 'undefined') return;
+      playAppleSound('click');
+      activeStudioProj = (idx + PROJEK_DATA.length) % PROJEK_DATA.length;
+      activeStudioScreen = 0;
+      toggleProjDropdown(false);
+      renderStudioStage();
+    }
+
+    function selectStudioScreen(scrIdx) {
+      playAppleSound('click');
+      activeStudioScreen = scrIdx;
+      renderStudioStage();
+    }
+
+    function stepStudioProject(delta) {
+      selectStudioProject(activeStudioProj + delta);
+    }
+
+    function openStudioGallery() {
+      if (typeof PROJEK_DATA === 'undefined') return;
+      const proj = PROJEK_DATA[activeStudioProj];
+      const docs = proj.images.map((img, i) => ({
+        name: `Layar ${i + 1}`,
+        filePath: img.filePath,
+        fileType: 'png'
+      }));
+      openQuickLook({
+        title: proj.title,
+        subtitle: `${proj.images.length} Tangkapan Layar Antarmuka`,
+        docs,
+        activeIndex: activeStudioScreen,
+        idInfo: proj.title
+      });
+    }
+
+    function openActiveProjectModal() {
+      if (typeof PROJEK_DATA === 'undefined') return;
+      playAppleSound('click');
+      const proj = PROJEK_DATA[activeStudioProj];
+      const meta = PROJEK_STUDIO_META[activeStudioProj] || PROJEK_STUDIO_META[0];
+      const { summary, features } = parseProjectParts(proj);
+
+      document.getElementById('sm-tag').textContent = `08 • PROJEK ${meta.shortName.toUpperCase()}`;
+      document.getElementById('sm-title').textContent = proj.title;
+      document.getElementById('sm-body').innerHTML = `
+        <p>${summary}</p>
+        <div class="p-3.5 rounded-2xl bg-[#0071E3]/[0.06] dark:bg-[#2997FF]/[0.08] border border-[#0071E3]/15 text-xs">
+          <div class="font-bold text-[#0071E3] dark:text-[#2997FF] uppercase tracking-wider text-[10px] mb-1">Arsitektur &amp; Fokus Teknis</div>
+          <div class="text-[#1D1D1F] dark:text-white font-medium">${meta.techFocus}</div>
+        </div>
+        <div class="space-y-2 pt-1">
+          ${features.map(f => {
+        const idxColon = f.indexOf(':');
+        const label = idxColon > 0 ? f.slice(0, idxColon) : f;
+        const desc = idxColon > 0 ? f.slice(idxColon + 1).trim() : '';
+        return `<div class="p-3.5 rounded-2xl bg-[#F5F5F7] dark:bg-[#2C2C2E] border border-black/[0.04] dark:border-white/[0.06]"><strong class="text-[#1D1D1F] dark:text-white">${label}</strong>${desc ? `<p class="text-xs mt-1 leading-relaxed">${desc}</p>` : ''}</div>`;
+      }).join('')}
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+          ${proj.images.map((img, i) => `
+            <div onclick="openStudioScreenFromModal(${i})" class="cursor-pointer rounded-2xl overflow-hidden bg-[#F5F5F7] dark:bg-[#2C2C2E] hover:ring-2 hover:ring-[#0071E3]/40 transition-all">
+              <div class="aspect-[16/10]"><img src="${encodeURI(img.filePath)}" alt="Layar ${i + 1}" class="w-full h-full object-cover" /></div>
+            </div>
+          `).join('')}
+        </div>
+        <div class="pt-1"><a href="projek.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-[#0071E3] text-white hover:bg-[#0077ED]">Buka Halaman Semua Projek &rarr;</a></div>
+      `;
+      document.getElementById('story-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openStudioScreenFromModal(idx) {
+      activeStudioScreen = idx;
+      openStudioGallery();
+    }
+
+    document.addEventListener('click', (e) => {
+      const wrap = document.getElementById('proj-dropdown-wrap');
+      if (isProjDropdownOpen && wrap && !wrap.contains(e.target)) {
+        toggleProjDropdown(false);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeStoryModal();
+        toggleProjDropdown(false);
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderStudioStage();
+      observeRevealCards('.cert-card.reveal-item');
+      document.querySelectorAll('[data-count]').forEach(el => {
+        const target = parseInt(el.getAttribute('data-count'), 10);
+        let current = 0;
+        const step = Math.max(1, Math.ceil(target / 28));
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) { el.textContent = target; clearInterval(timer); }
+          else { el.textContent = current; }
+        }, 28);
+      });
+
+      // 3D Magnetic Tilt on Storytelling Cards
+      document.querySelectorAll('.cert-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const r = card.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          card.style.transform = `perspective(1200px) rotateX(${(-y * 2.2).toFixed(2)}deg) rotateY(${(x * 2.2).toFixed(2)}deg) translateY(-3px)`;
+        }, { passive: true });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      });
+
+      // Side Progress Rail Spy
+      const chapters = Array.from(document.querySelectorAll('.story-chapter'));
+      const railLinks = document.querySelectorAll('[data-rail]');
+      if (chapters.length && railLinks.length) {
+        const railObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const id = entry.target.id;
+              railLinks.forEach(link => {
+                const dot = link.querySelector('.story-rail-dot');
+                if (dot) dot.classList.toggle('is-active', link.getAttribute('data-rail') === id);
+              });
+            }
+          });
+        }, { rootMargin: '-35% 0px -45% 0px' });
+        chapters.forEach(ch => railObserver.observe(ch));
+      }
+
+      // Infinite Rightward Certificate Marquee Gallery (Rendered from real PDFs)
+      const MARQUEE_CERTS = [
+        { title: 'Oracle Cloud Data Science Professional', filePath: 'assets/Sertifikasi/Oracle/1Z0-1110-25 - Oracle Cloud Infrastructure 2025 Data Science Professional/1Z0-1110-25 - Oracle Cloud Infrastructure 2025 Data Science Professional.pdf' },
+        { title: 'Microsoft Azure AI Fundamentals (AI-900)', filePath: 'assets/Sertifikasi/Microsoft/AI-900 Microsoft Azure AI Fundamentals.pdf' },
+        { title: 'Oracle Cloud AI Foundations Associate', filePath: 'assets/Sertifikasi/Oracle/1Z0-1122-25 - Oracle Cloud Infrastructure 2025 AI Foundations Associate/1Z0-1122-25 - Oracle Cloud Infrastructure 2025 AI Foundations Associate.pdf' },
+        { title: 'Alibaba Cloud Certified Developer', filePath: 'assets/Sertifikasi/Alibaba/Alibaba Cloud (International Certification) - Certified Developer.pdf' },
+        { title: 'Fortinet Certified Fundamentals in Cybersecurity', filePath: 'assets/Sertifikasi/Fortinet/Fortinet Certified Fundamentals in Cybersecurity.pdf' },
+        { title: 'Alibaba Cloud DataWorks', filePath: 'assets/Sertifikasi/Alibaba/Alibaba Cloud (International Certification) - DataWorks-Basic Knowledge.pdf' },
+        { title: 'AWS Cloud Practitioner Essentials', filePath: 'assets/Pelatihan/AWS/AWS - Cloud Practitioner Essentials.pdf' },
+        { title: 'IBM Data Classification & Summarization', filePath: 'assets/Pelatihan/IBM/Data Classification and Summarization Using IBM Granite/Data Classification and Summarization Using IBM Granite.pdf' },
+        { title: 'Blockchain Specialization (Coursera)', filePath: 'assets/Pelatihan/Coursera/Blockchain Specialization/0. University Buffalo - Spesialis Blockchain.pdf' },
+        { title: 'Dicoding Pemrograman Web', filePath: 'assets/Pelatihan/Dicoding/Dicoding - Belajar Dasar Pemrograman Web.pdf' }
+      ];
+
+      const marqueeTrack = document.getElementById('cert-marquee-track');
+      if (marqueeTrack) {
+        const renderItem = (c, idx) => `
+          <div onclick="openDoc('${c.filePath}', '${c.title}', 'pdf')" class="flex-shrink-0 w-56 sm:w-64 aspect-[16/10] rounded-[18px] overflow-hidden bg-[#F5F5F7] dark:bg-[#141416] ring-1 ring-black/[0.06] dark:ring-white/[0.08] cursor-pointer group hover:scale-[1.03] transition-transform duration-300 shadow-apple-sm" title="${c.title}">
+            <img data-marquee-idx="${idx}" alt="${c.title}" class="w-full h-full object-cover opacity-0 transition-opacity duration-500" />
+          </div>`;
+        // Duplicate array for seamless infinite loop moving right
+        marqueeTrack.innerHTML = [...MARQUEE_CERTS, ...MARQUEE_CERTS].map((c, i) => renderItem(c, i % MARQUEE_CERTS.length)).join('');
+
+        if (typeof pdfjsLib !== 'undefined') {
+          pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+          const marqueeObs = new IntersectionObserver((entries, obs) => {
+            if (!entries[0].isIntersecting) return;
+            obs.disconnect();
+            MARQUEE_CERTS.forEach(async (cert, idx) => {
+              try {
+                const pdf = await pdfjsLib.getDocument(encodeURI(cert.filePath)).promise;
+                const page = await pdf.getPage(1);
+                const viewport = page.getViewport({ scale: 0.65 });
+                const off = document.createElement('canvas');
+                off.width = viewport.width;
+                off.height = viewport.height;
+                await page.render({ canvasContext: off.getContext('2d'), viewport }).promise;
+                const dataUrl = off.toDataURL('image/jpeg', 0.86);
+                marqueeTrack.querySelectorAll(`img[data-marquee-idx="${idx}"]`).forEach(img => {
+                  img.src = dataUrl;
+                  img.classList.remove('opacity-0');
+                  img.classList.add('opacity-100');
+                });
+              } catch (e) { }
+            });
+          }, { rootMargin: '250px 0px' });
+          marqueeObs.observe(marqueeTrack);
+        }
+      }
+
+      // Apple Scrollytelling Continuous Scroll-Linked Transitions
+      const beats = Array.from(document.querySelectorAll('.story-beat'));
+      let ticking = false;
+      function updateScrollStory() {
+        const vh = window.innerHeight;
+        beats.forEach(beat => {
+          const rect = beat.getBoundingClientRect();
+          const center = rect.top + rect.height / 2;
+          const distFromCenter = Math.abs(center - vh * 0.52);
+          const norm = Math.max(0, 1 - distFromCenter / (vh * 0.48));
+          const ease = norm * norm * (3 - 2 * norm);
+          beat.style.opacity = (0.18 + ease * 0.82).toFixed(3);
+          beat.style.transform = `translateY(${((1 - ease) * 18).toFixed(1)}px) scale(${(0.95 + ease * 0.05).toFixed(3)})`;
+        });
+        ticking = false;
+      }
+      updateScrollStory();
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          requestAnimationFrame(updateScrollStory);
+          ticking = true;
+        }
+      }, { passive: true });
+    });
+  </script>
+</body>
+
+</html>

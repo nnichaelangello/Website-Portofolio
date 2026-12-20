@@ -1,0 +1,160 @@
+Saya ingin Anda membuat dan mengimplementasikan halaman **tentang/mengenai publikasi artikel ilmiah dari hasil riset** pada personal profile website saya.
+**Jenis konten yang akan ditampilkan:** judul, nama jurnal/conference, jenis publikasi jurnal atau conference, tingkat indeks, tanggal terbit, url, abstract. [data%20publikasi.txt](file;file:///c%3A/Users/Michael%20Angello/Documents/Michael/Website%20Profile/data%20publikasi.txt) 
+Lakukan implementasi secara langsung pada project yang tersedia. Jangan hanya memberikan konsep, rekomendasi, mockup, atau kode terpisah. Bangun halaman yang benar-benar berfungsi, interaktif, responsif, dan memiliki kualitas desain premium.
+
+# 1. CORE DESIGN IDENTITY
+Gunakan identitas desain utama:
+**Apple-Inspired Premium Editorial Minimalism**
+Padukan filosofi dan karakteristik desain berikut:
+- Apple Design Philosophy: simplicity, clarity, elegance, precision, consistency, and exceptional attention to detail.
+- Swiss International Typographic Style: structured grid, precise alignment, strong typography, and systematic visual hierarchy.
+- Modern Editorial Design: sophisticated composition, refined typography, generous whitespace, and premium content presentation.
+- Premium Minimalist UI: clean surfaces, subtle borders, restrained shadows, and carefully balanced proportions.
+- Contemporary Digital Experience: fluid animations, intuitive interactions, and seamless transitions.
+Hasilnya harus terasa sophisticated, elegant, timeless, modern, clean, professional, dan exceptionally polished.
+Jangan menghasilkan tampilan seperti template portfolio generik, dashboard admin, SaaS interface, atau website yang dipenuhi dekorasi tidak perlu. Jangan meniru Apple secara mentah. Adaptasikan filosofi desain Apple menjadi identitas personal website yang orisinal.
+
+# 2. VISUAL DESIGN SYSTEM
+Terapkan sistem visual yang konsisten dan terukur.
+**Color palette:**
+- Pure White: #FFFFFF
+- Apple Gray: #F5F5F7
+- Soft Gray: #E8E8ED
+- Charcoal: #1D1D1F
+- Secondary Text: #6E6E73
+- Apple Blue: #0071E3 sebagai accent terbatas.
+Gunakan Premium Light Theme sebagai default. Jaga keseimbangan warna dan hindari penggunaan warna yang tidak memiliki tujuan visual.
+**Typography:**
+- SF Pro Display sebagai referensi heading typography.
+- Inter untuk body text dan UI.
+- Geist Mono untuk technical metadata apabila diperlukan.
+- Gunakan font yang tersedia secara legal dan fallback yang sesuai.
+Terapkan strong typographic hierarchy, optimal font sizing, comfortable line-height, refined letter spacing, dan readability yang tinggi.
+**Layout and composition:**
+- Structured editorial grid.
+- Generous whitespace.
+- Precise alignment.
+- Consistent spacing scale.
+- Balanced proportions.
+- Refined content density.
+- Subtle separators.
+- Carefully controlled border radius.
+- Minimalist surfaces.
+- Consistent visual rhythm.
+Setiap elemen harus memiliki tujuan visual dan fungsional. Jangan memenuhi ruang kosong dengan komponen dekoratif yang tidak diperlukan.
+
+# 3. CONTENT-SPECIFIC DESIGN
+Rancang komposisi halaman berdasarkan karakteristik **[NAMA HALAMAN / JENIS KONTEN]**.
+Jangan sekadar menggunakan layout generik yang sama untuk semua kategori. Ciptakan pendekatan presentasi yang paling tepat untuk jenis konten yang sedang dibuat, tetapi tetap pertahankan seluruh identitas visual website.
+Pastikan informasi utama, metadata, deskripsi, tanggal, kategori, dokumentasi, dan elemen pendukung memiliki hierarki visual yang tepat.
+Prioritaskan keterbacaan, kejelasan informasi, estetika editorial, dan kemudahan pengguna dalam menjelajahi konten.
+Jangan mengarang, memanipulasi, atau mengasumsikan data faktual yang tidak saya berikan.
+
+# 4. UI COMPONENT DESIGN
+Rancang seluruh komponen UI dengan standar visual premium dan konsisten, meliputi:
+- Navigation dan navigational elements.
+- Buttons dan interactive links.
+- Content cards dan information panels.
+- Search dan filtering components jika relevan.
+- Tabs dan segmented controls jika relevan.
+- Dropdown dan contextual menus.
+- Modal, dialog, dan preview viewer.
+- Tooltips dan feedback indicators.
+- Loading, empty, success, dan error states.
+- Pagination atau progressive loading jika diperlukan.
+- Footer dan supporting elements.
+Berikan perhatian khusus pada default, hover, focus, active, selected, disabled, dan loading states.
+Gunakan Lucide icons atau ikon minimalis yang konsisten. Hindari ikon dekoratif yang tidak diperlukan.
+Jangan menggunakan semua komponen secara paksa. Pilih hanya yang benar-benar relevan dengan kebutuhan halaman.
+
+# 5. ANIMATION & MOTION DESIGN
+Animasi merupakan bagian penting dari pengalaman website, bukan sekadar dekorasi.
+Gunakan pendekatan **Apple-Inspired Subtle Motion Design** dengan karakteristik:
+- Smooth and natural transitions.
+- Refined entrance animations.
+- Subtle fade-in dan fade-up.
+- Staggered reveal untuk elemen yang saling berkaitan.
+- Scroll-triggered animations yang proporsional.
+- Sophisticated hover interactions.
+- Smooth modal dan dropdown transitions.
+- Subtle scale dan opacity transitions.
+- Fluid page transitions jika didukung arsitektur project.
+- Natural easing curves.
+- Consistent animation timing.
+Gunakan Framer Motion atau teknologi animasi yang sudah tersedia dalam project.
+Animasi harus terasa ringan, elegan, responsif, dan memiliki tujuan yang jelas. Hindari excessive motion, bouncing berlebihan, efek parallax yang tidak diperlukan, animasi yang terlalu lambat, dan efek visual yang mengganggu pembacaan.
+Hormati prefers-reduced-motion dan pastikan animasi tidak menghambat aksesibilitas maupun performa.
+
+# 6. INTERACTIVITY & USER EXPERIENCE
+Pastikan halaman bukan sekadar tampilan statis.
+Implementasikan interaksi yang relevan dan benar-benar berfungsi, seperti:
+- Interactive navigation.
+- Functional buttons dan links.
+- Search dan filtering apabila relevan.
+- Interactive content preview.
+- Modal atau full-screen viewer jika diperlukan.
+- Smooth scrolling.
+- Hover feedback.
+- Keyboard navigation.
+- Intuitive controls.
+- Responsive touch interactions.
+- Meaningful feedback untuk setiap tindakan pengguna.
+Setiap elemen yang secara visual terlihat interaktif harus benar-benar memiliki fungsi. Jangan membuat tombol palsu, link kosong, atau interaksi yang hanya berupa animasi tanpa fungsi.
+Pastikan pengalaman penggunaan terasa intuitif, seamless, dan konsisten pada seluruh perangkat.
+
+# 7. RESPONSIVE DESIGN
+Bangun responsive design yang benar-benar matang untuk:
+- Desktop dan large screens.
+- Laptop.
+- Tablet.
+- Mobile dan small screens.
+Jangan hanya mengecilkan layout desktop untuk mobile. Sesuaikan kembali typography, spacing, grid, komposisi, navigation, content density, dan interaction patterns berdasarkan ukuran layar.
+Pastikan tidak ada horizontal overflow, elemen bertumpuk, teks terpotong, atau komponen yang sulit digunakan.
+
+# 8. TECHNICAL IMPLEMENTATION
+- Periksa struktur project dan teknologi yang sudah digunakan sebelum melakukan perubahan.
+- Gunakan framework, dependencies, conventions, dan design system yang sudah tersedia.
+- Jangan mengganti teknologi utama tanpa alasan teknis yang kuat.
+- Gunakan reusable dan maintainable components.
+- Terapkan semantic HTML dan accessibility best practices.
+- Optimalkan image loading, font loading, dan rendering.
+- Hindari unnecessary dependencies.
+- Hindari duplicated code dan implementasi yang tidak efisien.
+- Pastikan tidak ada runtime errors, broken links, atau interaction bugs.
+- Pertahankan seluruh halaman dan fitur existing yang tidak terkait dengan pekerjaan ini.
+
+# 9. QUALITY ASSURANCE & FINAL REFINEMENT
+Setelah implementasi selesai, jangan langsung menganggap pekerjaan sudah selesai.
+Lakukan audit dan evaluasi menyeluruh terhadap:
+1. Visual consistency dan design identity.
+2. Typography, hierarchy, dan readability.
+3. Spacing, alignment, dan proportions.
+4. Layout dan visual composition.
+5. Color consistency dan contrast.
+6. Component styling dan interaction states.
+7. Animation quality dan motion consistency.
+8. Functional interactions.
+9. Responsive behavior pada berbagai viewport.
+10. Accessibility dan keyboard navigation.
+11. Performance dan rendering.
+12. Technical errors dan broken functionality.
+Jalankan project dan periksa hasil implementasi secara visual apabila browser atau browser automation tersedia. Jangan hanya mengandalkan pemeriksaan kode.
+Jika ditemukan kekurangan, inkonsistensi, bug, atau detail yang belum mencapai standar, segera perbaiki dan evaluasi kembali.
+
+# 10. FINAL ACCEPTANCE CRITERIA
+Hasil akhir wajib memenuhi seluruh karakteristik berikut:
+- Strong Apple-inspired visual identity.
+- Premium, sophisticated, and timeless appearance.
+- Exceptional typography and whitespace composition.
+- Precise and consistent visual details.
+- Elegant and purposeful animations.
+- Fully functional interactions.
+- Excellent responsive experience.
+- Clean and maintainable implementation.
+- Consistent integration with the existing website.
+
+**PRIORITAS UTAMA:**
+Jangan mengejar banyaknya elemen, efek, animasi, atau dekorasi. Kejar kualitas visual, ketepatan komposisi, refinement, konsistensi, dan pengalaman pengguna.
+Saya menginginkan hasil yang terlihat sederhana pada pandangan pertama, tetapi menunjukkan kualitas desain dan implementasi yang luar biasa ketika diperhatikan lebih dekat.
+Buat halaman ini seolah-olah dirancang oleh tim senior Apple-level product designers dan experienced frontend engineers, dengan identitas visual orisinal untuk personal profile website profesional.
+Mulai dengan memeriksa project, kemudian langsung implementasikan, uji, evaluasi, dan sempurnakan hasil akhirnya. Jangan berhenti pada tahap perencanaan atau memberikan instruksi implementasi kepada saya.
